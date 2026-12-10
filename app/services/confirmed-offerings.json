@@ -1,0 +1,394 @@
+{
+  "mortgage-post-closing-support": {
+    "title": "Mortgage Post Closing Support Services",
+    "group": "post-closing",
+    "workflow": [
+      "Post-Closing Compliance Reviews",
+      "Loan File Integrity Auditing",
+      "Automated Workflow Turnaround"
+    ],
+    "example": "A closed loan file lacks acknowledgment of one trailing item. Compare the completed file with the lender checklist and route the missing acknowledgment before marking the package complete.",
+    "deliverable": "A post-closing review index with outstanding items and responsible owners.",
+    "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
+    "photo": "/confirmed-services/mortgage-post-closing-support.jpg",
+    "alt": "Receiving the first work item of a shift"
+  },
+  "secure-document-storage": {
+    "title": "Secure document storage coordination",
+    "group": "post-closing",
+    "workflow": [
+      "Secure Facility Monitoring",
+      "Active Collateral File Storage",
+      "Online Document Viewing & Shipping Requests"
+    ],
+    "example": "An archived file has multiple versions with similar names. Record the version and location approved by the custodian so authorized staff can retrieve the correct file.",
+    "deliverable": "An inventory and retrieval log showing approved placement and access routing.",
+    "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
+    "photo": "/confirmed-services/secure-document-storage.jpg",
+    "alt": "A quiet moment immediately after the task"
+  },
+  "recorded-document-retrieval": {
+    "title": "Tiered Recorded Document Retrieval",
+    "group": "post-closing",
+    "workflow": [
+      "Retrieval Service Tiers",
+      "Document Tracking System",
+      "Online Access to Recorded Documents"
+    ],
+    "example": "A recorded document request uses an incomplete instrument number. Capture the missing identifier and send it to the authorized retrieval owner before matching a record.",
+    "deliverable": "A retrieval log with official references, corrections and delivery confirmation.",
+    "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
+    "photo": "/confirmed-services/recorded-document-retrieval.jpg",
+    "alt": "Preparing the next day’s materials"
+  },
+  "listing-transaction-coordinator": {
+    "title": "Listing-Side Transaction Coordination and Disclosure Tracking",
+    "group": "coordination",
+    "workflow": [
+      "Listing packet organization",
+      "Seller disclosure and report tracking",
+      "Document version control and delivery records for agent review"
+    ],
+    "example": "A new listing packet lacks one signed disclosure. Track the missing item and date, then route it to the listing agent before handing the packet to the next owner.",
+    "deliverable": "A checklist and listing packet index with delivery and review status.",
+    "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
+    "photo": "/confirmed-services/listing-transaction-coordinator.jpg",
+    "alt": "A field note or paper worklist being updated"
+  },
+  "transaction-communication-coordination": {
+    "title": "Multi-Party Communication Coordination for Closings",
+    "group": "coordination",
+    "workflow": [
+      "Lender & Title Follow-Up",
+      "Inspector Scheduling & Updates",
+      "Agent Status Reporting"
+    ],
+    "example": "A party sends an update that conflicts with the latest closing schedule. Record both sources and prepare a clarification request for the coordinator responsible for the timeline.",
+    "deliverable": "A stakeholder communication log with current expectations and unresolved requests.",
+    "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
+    "photo": "/confirmed-services/transaction-communication-coordination.jpg",
+    "alt": "A detail of the actual tools in use"
+  },
+  "post-closing-investor-delivery": {
+    "title": "Post-Closing Investor Delivery for Mortgage Lenders",
+    "group": "post-closing",
+    "workflow": [
+      "Post-closing deliverables",
+      "Investor-ready package standards",
+      "Delivery format and tracking"
+    ],
+    "example": "An investor acknowledges receipt of a packet but flags an outdated attachment. Record the returned item and create a reviewed replacement task with the source reference.",
+    "deliverable": "An investor delivery tracker with packet versions and confirmations.",
+    "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
+    "photo": "/confirmed-services/post-closing-investor-delivery.jpg",
+    "alt": "An anonymous workstation between appointments"
+  },
+  "trailing-document-management": {
+    "title": "Settlement Package & Trailing Document Management",
+    "group": "post-closing",
+    "workflow": [
+      "Trailing Document Tracking & Retrieval",
+      "Document Retention",
+      "Secured Online Access & Reporting"
+    ],
+    "example": "A recorded item still has no return date near the follow-up window. Record the submission reference and identify the authorized party who can check the status.",
+    "deliverable": "A trailing-document register with expected dates, actions and confirmations.",
+    "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
+    "photo": "/confirmed-services/trailing-document-management.jpg",
+    "alt": "An informal walk-through in the working space"
+  },
+  "real-estate-transaction-management-services": {
+    "title": "Closing Process Management and Transaction Coordination Services",
+    "group": "coordination",
+    "workflow": [
+      "Document Coordination Services",
+      "Closing File Preparation",
+      "Post-Closing Records Management"
+    ],
+    "example": "A transaction shifts from intake to due diligence while two forms are pending. Keep the tasks open and send the owner a consolidated status view before moving the file label.",
+    "deliverable": "A transaction file index with milestones, documents and pending decisions.",
+    "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
+    "photo": "/confirmed-services/real-estate-transaction-management-services.jpg",
+    "alt": "Looking up a reference before making a decision"
+  },
+  "real-estate-transaction-management-phoenix": {
+    "title": "Full Transaction Management from Contract to Close",
+    "group": "coordination",
+    "workflow": [
+      "Residential and commercial file coverage",
+      "Purchase agreement to closing scope",
+      "Multi-party communication management"
+    ],
+    "example": "A Phoenix team is managing several local files with overlapping milestone dates. Separate each property’s signed terms and use the agent’s approved timeline before sending reminders.",
+    "deliverable": "A Phoenix transaction worklist using the actual file terms and assigned parties.",
+    "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
+    "photo": "/confirmed-services/real-estate-transaction-management-phoenix.jpg",
+    "alt": "A practical bottleneck being resolved"
+  },
+  "buyer-s-agent-transaction-coordinator-phoenix": {
+    "title": "Buyer's Agent Transaction Coordination Services",
+    "group": "coordination",
+    "workflow": [
+      "Buyer-side coordination scope",
+      "Administrative workload reduction",
+      "Deadline and paperwork management"
+    ],
+    "example": "An inspection deadline is approaching while the revised agreement has not reached the buyer’s agent. Preserve the last approved schedule and escalate the missing document.",
+    "deliverable": "A buyer-side checklist with milestone references, communications and handoffs.",
+    "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
+    "photo": "/confirmed-services/buyer-s-agent-transaction-coordinator-phoenix.jpg",
+    "alt": "One person reviewing a routine correction"
+  },
+  "escrow-coordination-support": {
+    "title": "Escrow and Lender Status Coordination Support",
+    "group": "closing",
+    "workflow": [
+      "Transaction contact list maintenance",
+      "Status requests to escrow, title and lender",
+      "Relay of confirmed information and unresolved issues"
+    ],
+    "example": "A title status update and lender estimate list different signing dates. Log both sources and ask the escrow owner to confirm the schedule before contacting signers.",
+    "deliverable": "A settlement status tracker with dated source references and next owner.",
+    "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
+    "photo": "/confirmed-services/escrow-coordination-support.jpg",
+    "alt": "Following up on one missing piece"
+  },
+  "loan-document-coordination": {
+    "title": "Loan Document and Closing Requirements Coordination",
+    "group": "closing",
+    "workflow": [
+      "Lender Requirements Tracking",
+      "Loan Document Follow-Up",
+      "Closing Readiness Review"
+    ],
+    "example": "The lender requests a missing form shortly before signing. Match the request to the current loan file and assign follow-up to the party responsible for the approved version.",
+    "deliverable": "A loan-document worklist with completion checks and receipt evidence.",
+    "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
+    "photo": "/confirmed-services/loan-document-coordination.jpg",
+    "alt": "A colleague explaining one small detail"
+  },
+  "eclose-document-delivery": {
+    "title": "Hybrid and eClose Closing Package Delivery",
+    "group": "closing",
+    "workflow": [
+      "Paper, hybrid and eClose formats",
+      "Delivery to platform, title agent or closing attorney",
+      "Format and integration requirements"
+    ],
+    "example": "An electronic packet is addressed to an outdated recipient. Hold delivery until the closing owner verifies the address and expected format.",
+    "deliverable": "An electronic delivery register with permissions, versions and acknowledgments.",
+    "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
+    "photo": "/confirmed-services/eclose-document-delivery.jpg",
+    "alt": "A check before sending something out"
+  },
+  "cd-fee-reconciliation": {
+    "title": "Fee Reconciliation and Loan Estimate Comparison",
+    "group": "controls",
+    "workflow": [
+      "Line-by-line fee audit method",
+      "Final CD vs initial Loan Estimate comparison",
+      "Mismatch list delivered to your team"
+    ],
+    "example": "A revised disclosure differs from the settlement draft on one line. Tie both values to their versions and send the discrepancy to the settlement reviewer.",
+    "deliverable": "A fee comparison worksheet showing document version and unresolved differences.",
+    "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
+    "photo": "/confirmed-services/cd-fee-reconciliation.jpg",
+    "alt": "Sorting completed and outstanding work"
+  },
+  "trid-compliant-cd-support": {
+    "title": "Closing disclosure timing and documentation support",
+    "group": "controls",
+    "workflow": [
+      "TRID compliance approach",
+      "Timing tracking FAQ",
+      "Turnaround expectations and SLAs"
+    ],
+    "example": "A corrected disclosure has an unresolved issue date. Record issue and receipt references as provided and escalate any timing interpretation to the compliance owner.",
+    "deliverable": "A disclosure event log and evidence checklist for licensed review.",
+    "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
+    "photo": "/confirmed-services/trid-compliant-cd-support.jpg",
+    "alt": "Finishing the last open item before leaving"
+  },
+  "title-company-closing-support-services": {
+    "title": "Closing Support Services for Real Estate Transactions",
+    "group": "closing",
+    "workflow": [
+      "Closing Checklist Support",
+      "Document Coordination",
+      "Closing File Preparation"
+    ],
+    "example": "A title closer asks whether the pre-signing packet is complete. Mark missing items against the approved checklist and identify which party still holds each item.",
+    "deliverable": "A closing readiness checklist with confirmations and open owners.",
+    "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
+    "photo": "/confirmed-services/title-company-closing-support-services.jpg",
+    "alt": "The person responsible taking a call"
+  },
+  "transaction-file-audit-for-compliance": {
+    "title": "Transaction File Audit and Compliance Review",
+    "group": "controls",
+    "workflow": [
+      "Required Forms and Disclosures Checklist Review",
+      "Missing, Unsigned and Inconsistent Document Identification",
+      "Audit Findings Summary and Remediation Tracking"
+    ],
+    "example": "An archived file has an unsigned copy beside a signed version. Identify evidence of the approved version and record the unresolved source distinction for the reviewer.",
+    "deliverable": "An audit checklist and exception log with source and decision status.",
+    "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
+    "photo": "/confirmed-services/transaction-file-audit-for-compliance.jpg",
+    "alt": "Checking a discrepancy against a second source"
+  },
+  "transaction-coordination-for-closing-attorneys": {
+    "title": "Attorney-Supervised Closing Transaction Coordination",
+    "group": "coordination",
+    "workflow": [
+      "Scope of Attorney-Managed Closing Support",
+      "Title, Escrow and Stakeholder Coordination Workflow",
+      "Milestone Tracking and Status Reporting"
+    ],
+    "example": "Counsel requests a current timeline before reviewing a document. Collect dates from the approved source records and flag entries where the responsible party has not confirmed them.",
+    "deliverable": "A coordination timeline with original references, owners and open requests.",
+    "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
+    "photo": "/confirmed-services/transaction-coordination-for-closing-attorneys.jpg",
+    "alt": "Someone retrieving an item from its normal storage"
+  },
+  "post-closing-audit-and-reconciliation": {
+    "title": "Post-Closing Audit and Reconciliation Support",
+    "group": "controls",
+    "workflow": [
+      "Post-Closing File Review and Document Completeness Check",
+      "Closing Financials Reconciliation Against Settlement Records",
+      "Exception Reporting and Corrections Follow-Up"
+    ],
+    "example": "The final file index and settlement packet disagree about a fee attachment. Flag the discrepancy and direct the reconciliation question to the settlement reviewer.",
+    "deliverable": "A post-closing audit packet with references, exceptions and sign-off record.",
+    "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
+    "photo": "/confirmed-services/post-closing-audit-and-reconciliation.jpg",
+    "alt": "Preparing an item for handoff"
+  },
+  "notary-appointment-scheduling": {
+    "title": "Notary Appointment Scheduling Coordination for Closings",
+    "group": "closing",
+    "workflow": [
+      "Signing Appointment Booking and Confirmation",
+      "Notary Availability and After-Hours Travel Fee Coordination",
+      "Signer Reminder and Rescheduling Management"
+    ],
+    "example": "A signer changes availability after the booking is made. Confirm the cancellation and revised window using the agreed instructions before marking the new appointment as confirmed.",
+    "deliverable": "A signing appointment tracker with time, location and confirmations.",
+    "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
+    "photo": "/confirmed-services/notary-appointment-scheduling.jpg",
+    "alt": "A brief question between two colleagues"
+  },
+  "assignment-and-trustee-substitution-services": {
+    "title": "Assignment & Substitution of Trustee Services",
+    "group": "closing",
+    "workflow": [
+      "Assignment Generation & Recording",
+      "Substitution of Trustee Services",
+      "Collateral Package Management"
+    ],
+    "example": "A recording submission references an outdated document version. Preserve the submitted reference and route document selection to the authorized filing owner.",
+    "deliverable": "A recording status register with version references and open questions.",
+    "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
+    "photo": "/refresh-20261113/home.webp",
+    "alt": "Real estate operations staff working with transaction materials"
+  },
+  "property-deed-recording-services": {
+    "title": "Post-Closing Deed Recording Coordination",
+    "group": "post-closing",
+    "workflow": [
+      "Scope: submitting executed deeds and closing documents to the county recorder, tracking recording status and confirming recorded copies are received",
+      "Process: document completeness check, e-recording or courier submission, follow-up on rejections or corrections, delivery of recorded instruments to the file",
+      "Jurisdiction and fee handling: county-specific recording requirements, transfer tax and recording fee reconciliation, turnaround expectations"
+    ],
+    "example": "An expected recording confirmation is absent from the file. Record the official submission reference and ask the recording owner to verify status.",
+    "deliverable": "A deed recording tracker with submitted, confirmed and unresolved status.",
+    "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
+    "photo": "/refresh-20261113/services.webp",
+    "alt": "Real estate operations staff working with transaction materials"
+  },
+  "reo-bank-owned-escrow": {
+    "title": "Bank-Owned Property (REO) Escrow Management",
+    "group": "closing",
+    "workflow": [
+      "Lender Requirement Review",
+      "Distressed-Sale Timeline Management",
+      "Document and Disclosure Coordination"
+    ],
+    "example": "A bank-owned property checklist adds a lender-specific document. Log the latest requirement and have the authorized escrow owner confirm acceptance before changing the readiness status.",
+    "deliverable": "An REO file status tracker with lender-specific requirements and owners.",
+    "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
+    "photo": "/refresh-20261113/research.webp",
+    "alt": "Real estate operations staff working with transaction materials"
+  },
+  "hmda-audit-support": {
+    "title": "HMDA and Data Integrity Audits",
+    "group": "controls",
+    "workflow": [
+      "HMDA Audit Process",
+      "Title Verification Review",
+      "Cross-System Data Consistency Checks"
+    ],
+    "example": "The reporting export has a blank field while the supporting file contains a value. Add the record to a discrepancy list for the compliance owner’s review before any data change.",
+    "deliverable": "A data integrity reconciliation file with supporting references and dispositions.",
+    "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
+    "photo": "/refresh-20261113/blog.webp",
+    "alt": "Real estate operations staff working with transaction materials"
+  },
+  "tract-and-subdivision-escrow": {
+    "title": "Builder and Developer Tract/Subdivision Escrow Support",
+    "group": "closing",
+    "workflow": [
+      "Builder Workflow Intake",
+      "Multi-Unit Closing Coordination",
+      "Developer Stakeholder Updates"
+    ],
+    "example": "Several units share a release batch but one plot still lacks a confirmation. Separate that file and keep the remaining batch statuses traceable to their unit identifiers.",
+    "deliverable": "A subdivision closing status register with unit-level milestones and holds.",
+    "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
+    "photo": "/images/editorial/services-closing-workflow.jpg",
+    "alt": "Real estate operations staff working with transaction materials"
+  },
+  "relocation-escrow-services": {
+    "title": "Relocation Transaction Escrow Coordination",
+    "group": "closing",
+    "workflow": [
+      "Corporate Relocation Intake",
+      "Accelerated Closing Scheduling",
+      "Cross-Party Communication"
+    ],
+    "example": "A relocation file needs a revised signing window to align with a move. Record the request and approved constraints and escalate any timing commitment to the escrow owner.",
+    "deliverable": "A relocation milestone schedule and stakeholder communication log.",
+    "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
+    "photo": "/images/editorial/blog-closing-workflow.jpg",
+    "alt": "Real estate operations staff working with transaction materials"
+  },
+  "real-estate-closing-dispute-resolution-support-service": {
+    "title": "Closing Dispute Resolution Support for Real Estate Transactions",
+    "group": "controls",
+    "workflow": [
+      "Issue Intake and Documentation: how disputed items such as payoff figures, fees, repairs or missing documents are captured and logged",
+      "Stakeholder Communication and Mediation Support: how parties are kept informed and moved toward a documented resolution without providing legal advice",
+      "Resolution Records and Handoff: how agreed outcomes are written up, filed in the closing record and escalated to counsel when needed"
+    ],
+    "example": "Two parties disagree about whether a document was delivered. Preserve the delivery record and competing descriptions and send the issue to the authorized dispute owner.",
+    "deliverable": "A dispute record with timeline, evidence, assigned owner and next review date.",
+    "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
+    "photo": "/images/editorial/research-closing-analysis.jpg",
+    "alt": "Real estate operations staff working with transaction materials"
+  },
+  "real-estate-database-creation": {
+    "title": "Real Estate Database Creation and Maintenance",
+    "group": "post-closing",
+    "workflow": [
+      "Database structure and indexing",
+      "Ongoing maintenance and updates",
+      "Search and retrieval setup"
+    ],
+    "example": "A new database entry has a property address already used by an adjacent unit. Compare the unit identifiers before proposing any deduplication for the data owner.",
+    "deliverable": "An indexed transaction data set with validation notes and exception records.",
+    "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
+    "photo": "/refresh-20261113/bacolod-team.png",
+    "alt": "Real estate operations staff working with transaction materials"
+  }
+}
