@@ -1,0 +1,212 @@
+[
+  {
+    "name": "Projects & operations",
+    "items": [
+      {
+        "path": "/services/assignment-and-trustee-substitution-services",
+        "title": "Assignment & Substitution of Trustee Services",
+        "image": "/refresh-20261113/home.webp"
+      },
+      {
+        "path": "/services/transaction-coordination-for-closing-attorneys",
+        "title": "Attorney-Supervised Closing Transaction Coordination",
+        "image": "/confirmed-services/transaction-coordination-for-closing-attorneys.jpg"
+      },
+      {
+        "path": "/services/reo-bank-owned-escrow",
+        "title": "Bank-Owned Property (REO) Escrow Management",
+        "image": "/refresh-20261113/research.webp"
+      },
+      {
+        "path": "/services/buyer-s-agent-transaction-coordinator-phoenix",
+        "title": "Buyer's Agent Transaction Coordination Services",
+        "image": "/confirmed-services/buyer-s-agent-transaction-coordinator-phoenix.jpg"
+      },
+      {
+        "path": "/services/closing-checklist-support",
+        "title": "Closing checklist support",
+        "image": "/refresh-20261113/service1.webp"
+      },
+      {
+        "path": "/services/real-estate-closing-dispute-resolution-support-service",
+        "title": "Closing Dispute Resolution Support for Real Estate Transactions",
+        "image": "/images/editorial/research-closing-analysis.jpg"
+      },
+      {
+        "path": "/services/title-company-closing-support-services",
+        "title": "Closing Support Services for Real Estate Transactions",
+        "image": "/confirmed-services/title-company-closing-support-services.jpg"
+      },
+      {
+        "path": "/services/document-coordination",
+        "title": "Contract and amendment coordination",
+        "image": "/refresh-20261113/service2.webp"
+      },
+      {
+        "path": "/services/escrow-coordination-support",
+        "title": "Escrow and Lender Status Coordination Support",
+        "image": "/confirmed-services/escrow-coordination-support.jpg"
+      },
+      {
+        "path": "/services/real-estate-transaction-management-phoenix",
+        "title": "Full Transaction Management from Contract to Close",
+        "image": "/confirmed-services/real-estate-transaction-management-phoenix.jpg"
+      },
+      {
+        "path": "/services/eclose-document-delivery",
+        "title": "Hybrid and eClose Closing Package Delivery",
+        "image": "/confirmed-services/eclose-document-delivery.jpg"
+      },
+      {
+        "path": "/services/mortgage-post-closing-support",
+        "title": "Mortgage Post Closing Support Services",
+        "image": "/confirmed-services/mortgage-post-closing-support.jpg"
+      },
+      {
+        "path": "/services/post-closing-investor-delivery",
+        "title": "Post-Closing Investor Delivery for Mortgage Lenders",
+        "image": "/confirmed-services/post-closing-investor-delivery.jpg"
+      },
+      {
+        "path": "/services/real-estate-transaction-management-services",
+        "title": "Real Estate Closing and Transaction Coordination",
+        "image": "/confirmed-services/real-estate-transaction-management-services.jpg"
+      },
+      {
+        "path": "/services/real-estate-database-creation",
+        "title": "Real Estate Database Creation and Maintenance",
+        "image": "/service-photography/real-estate-database-creation.webp"
+      },
+      {
+        "path": "/services/relocation-escrow-services",
+        "title": "Relocation Transaction Escrow Coordination",
+        "image": "/images/editorial/blog-closing-workflow.jpg"
+      },
+      {
+        "path": "/services/stakeholder-updates",
+        "title": "Stakeholder update support",
+        "image": "/refresh-20261113/service3.webp"
+      }
+    ]
+  },
+  {
+    "name": "Finance & billing",
+    "items": [
+      {
+        "path": "/services/cd-fee-reconciliation",
+        "title": "Fee Reconciliation and Loan Estimate Comparison",
+        "image": "/confirmed-services/cd-fee-reconciliation.jpg"
+      },
+      {
+        "path": "/services/post-closing-audit-and-reconciliation",
+        "title": "Post-Closing Audit and Reconciliation Support",
+        "image": "/confirmed-services/post-closing-audit-and-reconciliation.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Scheduling & follow-up",
+    "items": [
+      {
+        "path": "/services/closing-exception-follow-up",
+        "title": "Closing exception follow-up",
+        "image": "/refresh-20261113/service8.webp"
+      },
+      {
+        "path": "/services/closing-file-preparation",
+        "title": "Closing package and notary booking support",
+        "image": "/refresh-20261113/service5.webp"
+      },
+      {
+        "path": "/services/notary-appointment-scheduling",
+        "title": "Notary Appointment Scheduling Coordination for Closings",
+        "image": "/confirmed-services/notary-appointment-scheduling.jpg"
+      },
+      {
+        "path": "/services/signing-appointment-coordination",
+        "title": "Signing appointment coordination",
+        "image": "/refresh-20261113/service7.webp"
+      }
+    ]
+  },
+  {
+    "name": "Records & reporting",
+    "items": [
+      {
+        "path": "/services/trid-compliant-cd-support",
+        "title": "Closing disclosure timing and documentation support",
+        "image": "/confirmed-services/trid-compliant-cd-support.jpg"
+      },
+      {
+        "path": "/services/date-milestone-tracking",
+        "title": "Contract timeline and deadline tracking",
+        "image": "/refresh-20261113/service4.webp"
+      },
+      {
+        "path": "/services/hmda-audit-support",
+        "title": "HMDA and Data Integrity Audits",
+        "image": "/refresh-20261113/blog.webp"
+      },
+      {
+        "path": "/services/listing-transaction-coordinator",
+        "title": "Listing-Side Transaction Coordination and Disclosure Tracking",
+        "image": "/confirmed-services/listing-transaction-coordinator.jpg"
+      },
+      {
+        "path": "/services/loan-document-coordination",
+        "title": "Loan Document and Closing Requirements Coordination",
+        "image": "/confirmed-services/loan-document-coordination.jpg"
+      },
+      {
+        "path": "/services/property-deed-recording-services",
+        "title": "Post-Closing Deed Recording Coordination",
+        "image": "/refresh-20261113/services.webp"
+      },
+      {
+        "path": "/services/post-closing-records",
+        "title": "Post-closing document management",
+        "image": "/refresh-20261113/service6.webp"
+      },
+      {
+        "path": "/services/secure-document-storage",
+        "title": "Secure document storage coordination",
+        "image": "/confirmed-services/secure-document-storage.jpg"
+      },
+      {
+        "path": "/services/trailing-document-management",
+        "title": "Settlement Package & Trailing Document Management",
+        "image": "/confirmed-services/trailing-document-management.jpg"
+      },
+      {
+        "path": "/services/recorded-document-retrieval",
+        "title": "Tiered Recorded Document Retrieval",
+        "image": "/confirmed-services/recorded-document-retrieval.jpg"
+      },
+      {
+        "path": "/services/transaction-file-audit-for-compliance",
+        "title": "Transaction File Audit and Compliance Review",
+        "image": "/confirmed-services/transaction-file-audit-for-compliance.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Systems & delivery",
+    "items": [
+      {
+        "path": "/services/tract-and-subdivision-escrow",
+        "title": "Builder and Developer Tract/Subdivision Escrow Support",
+        "image": "/images/editorial/services-closing-workflow.jpg"
+      }
+    ]
+  },
+  {
+    "name": "Clients & communication",
+    "items": [
+      {
+        "path": "/services/transaction-communication-coordination",
+        "title": "Multi-Party Communication Coordination for Closings",
+        "image": "/confirmed-services/transaction-communication-coordination.jpg"
+      }
+    ]
+  }
+]
