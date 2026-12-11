@@ -291,7 +291,42 @@
     "deliverable": "A recording status register with version references and open questions.",
     "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
     "photo": "/refresh-20261113/home.webp",
-    "alt": "Real estate operations staff working with transaction materials"
+    "alt": "Real estate operations staff working with transaction materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Build a file around the authorized instruction",
+          "paragraphs": [
+            "Begin with the client’s written assignment, approved templates, and document checklist. Record the property or collateral reference, source identifiers, version dates, and named file owner. Confirm how your team distinguishes a draft prepared for review from an executed document approved for submission.",
+            "Use client-provided instructions to collect supporting records and flag missing information. The coordinator tracks the file and records what the approved source shows. The authorized legal, title, or recording owner determines document requirements, signers, wording, and submission authority for the particular matter."
+          ]
+        },
+        {
+          "heading": "Make each step legible to the next reviewer",
+          "paragraphs": [
+            "Keep record versions identifiable, including any superseded copy that your retention policy preserves. Track requested signatures, the review status, and the responsible party. If a name, reference, or effective date differs between records, present both sources and hold the affected item while the owner confirms the correct instruction.",
+            "Some teams distinguish submitted, accepted for intake, recorded, and returned for correction. Agree the evidence needed for each state before tracking begins. When a record is returned, retain its reason and source reference and route any required change to the attorney or authorized file owner."
+          ]
+        },
+        {
+          "heading": "Example of an inconsistent reference in collateral records",
+          "paragraphs": [
+            "A certificate in the approved package uses a different reference from the current cover sheet. The coordinator logs the discrepancy, attaches the source locations, and marks the file pending review. The title or legal owner confirms the correct reference and authorizes the revised version. A later recording confirmation is linked to that authorized version.",
+            "The handoff can include the current file index, signed-copy status, review approvals, submission evidence, and the item history. Retain the effective version, owner and due date of unresolved items so a second reviewer can continue the follow-up."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Does the role decide which form is appropriate?",
+          "answer": "Qualified, authorized owners determine the template, legal requirements, and approval route. The coordinator follows their instructions and tracks the documents and open questions."
+        },
+        {
+          "question": "How should the team handle a returned document?",
+          "answer": "Record the return reason, date, file identifier, and affected version. Give the authorized reviewer the original instruction and evidence before any corrected version is released."
+        }
+      ]
+    }
   },
   "property-deed-recording-services": {
     "title": "Post-Closing Deed Recording Coordination",
@@ -361,7 +396,42 @@
     "deliverable": "A relocation milestone schedule and stakeholder communication log.",
     "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
     "photo": "/images/editorial/blog-closing-workflow.jpg",
-    "alt": "Real estate operations staff working with transaction materials"
+    "alt": "Real estate operations staff working with transaction materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Organize the relocation file around confirmed milestones",
+          "paragraphs": [
+            "Start with the relocation agreement or instructions the company has approved for administrative use. Identify the employee, relocation company or employer contact, settlement contact, and other authorized participants. Give each party an approved communication route, and document who can confirm dates and who can approve a change in terms.",
+            "Maintain separate dates for contract targets, participant commitments, and confirmed completion. A condensed schedule can bring lender, title, and relocation deadlines close together. Record dependencies and their source so the reviewer can understand what moves when a milestone slips."
+          ]
+        },
+        {
+          "heading": "Track requests without expanding authority",
+          "paragraphs": [
+            "Use one file index for approved checklists, instructions, receipts, and information outstanding from each party. Record when a request was made, when it was acknowledged, and which contact or owner needs to act. Handle conflicting instructions by retaining both references and asking the designated escrow or settlement lead to decide which one controls.",
+            "Share status under the company’s security and information-sharing rules. Keep wire instructions, legal documents, and transfer of funds within the organization’s approved authority and systems. The coordinator can make follow-up visible while authorized escrow staff control the consequential actions."
+          ]
+        },
+        {
+          "heading": "Example of a late employer confirmation",
+          "paragraphs": [
+            "An employee’s travel plan changes while an employer reimbursement confirmation is still outstanding. The coordinator updates the administrative calendar, notes which meeting and document milestones could be affected, and routes the pending confirmation to the authorized employer contact. The settlement lead receives the source, existing dates, and suggested review time without a new promise being made.",
+            "A reviewer receives the current file index, outstanding requests by owner, approaching milestones, and the history of approved schedule changes. Mark a milestone complete from its approved source and keep any late confirmation tied to the original request."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "Who decides whether a date can move?",
+          "answer": "The settlement or relocation owner named by the client authorizes scheduling changes affecting participants or terms. The coordinator gathers available dates and records downstream effects."
+        },
+        {
+          "question": "Can a coordinator share documents with all participants?",
+          "answer": "Use the client’s authorized recipient list and delivery process for each document type. Route uncertain permissions to the settlement owner before distribution."
+        }
+      ]
+    }
   },
   "real-estate-closing-dispute-resolution-support-service": {
     "title": "Closing Dispute Resolution Support for Real Estate Transactions",
