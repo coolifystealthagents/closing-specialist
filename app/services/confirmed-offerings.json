@@ -11,7 +11,39 @@
     "deliverable": "A post-closing review index with outstanding items and responsible owners.",
     "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
     "photo": "/confirmed-services/mortgage-post-closing-support.jpg",
-    "alt": "Receiving the first work item of a shift"
+    "alt": "Receiving the first work item of a shift",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Use the lender's post-close checklist, signed documents, delivery conditions and approved file index. Capture outstanding acknowledgements by package.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "A dispatch receipt, acceptance from the recipient and final recorded copy describe different events. Keep each visible until the applicable requirement is cleared by the authorized owner."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a dated file acceptance checklist and named follow-ups for missing items.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A lender requires a recorded item that is still pending with the recorder. Report its known status and retain the submission reference.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "secure-document-storage": {
     "title": "Secure document storage coordination",
@@ -25,7 +57,39 @@
     "deliverable": "An inventory and retrieval log showing approved placement and access routing.",
     "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
     "photo": "/confirmed-services/secure-document-storage.jpg",
-    "alt": "A quiet moment immediately after the task"
+    "alt": "A quiet moment immediately after the task",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Agree on approved folders, access roles, file naming, retention schedule owner and location of original documents. Index records before moving them.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "A dispatch receipt, acceptance from the recipient and final recorded copy describe different events. Keep each visible until the applicable requirement is cleared by the authorized owner."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a storage index with receipt dates, document versions and exceptions. The authorized custodian controls access and disposition.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A corrected document arrives after the archived packet is shared. Preserve the approved versions and ask the record owner whether the new version requires distribution.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "recorded-document-retrieval": {
     "title": "Tiered Recorded Document Retrieval",
@@ -39,7 +103,39 @@
     "deliverable": "A retrieval log with official references, corrections and delivery confirmation.",
     "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
     "photo": "/confirmed-services/recorded-document-retrieval.jpg",
-    "alt": "Preparing the next day’s materials"
+    "alt": "Preparing the next day’s materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Confirm instrument number or search details, recording jurisdiction, approved source and custodian. Distinguish a submission receipt from a recorded copy.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "A dispatch receipt, acceptance from the recipient and final recorded copy describe different events. Keep each visible until the applicable requirement is cleared by the authorized owner."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return the retrieved record with index details or a documented reason it remains outstanding.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A search finds two instruments with similar party names. Verify the instrument and property information before attaching a result.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "listing-transaction-coordinator": {
     "title": "Listing-Side Transaction Coordination and Disclosure Tracking",
@@ -53,7 +149,39 @@
     "deliverable": "A checklist and listing packet index with delivery and review status.",
     "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
     "photo": "/confirmed-services/listing-transaction-coordinator.jpg",
-    "alt": "A field note or paper worklist being updated"
+    "alt": "A field note or paper worklist being updated",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Collect the approved listing agreement, relevant dates, contract status and the agent's task checklist. Assign each dependency to a contact or role.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Assign dates, file versions and the next contact in the same system your team uses for the milestone tracker. A changed date needs an owner and confirmation before others rely on it."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a transaction timeline, document checklist and open decisions for the listing agent.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "An addendum arrives with a proposed inspection date that differs from the current calendar. Route it for confirmation before changing reminders.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "transaction-communication-coordination": {
     "title": "Multi-Party Communication Coordination for Closings",
@@ -67,7 +195,39 @@
     "deliverable": "A stakeholder communication log with current expectations and unresolved requests.",
     "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
     "photo": "/confirmed-services/transaction-communication-coordination.jpg",
-    "alt": "A detail of the actual tools in use"
+    "alt": "A detail of the actual tools in use",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Define approved participants, communication channels, milestone notices and fields that must stay confidential. Track each outstanding question and sender.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Assign dates, file versions and the next contact in the same system your team uses for the milestone tracker. A changed date needs an owner and confirmation before others rely on it."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a dated communication log, confirmed decisions and outstanding follow-ups.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A buyer's update conflicts with a closing date shared by escrow. Record both sources and ask the responsible party to approve the correct date.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "post-closing-investor-delivery": {
     "title": "Post-Closing Investor Delivery for Mortgage Lenders",
@@ -81,7 +241,39 @@
     "deliverable": "An investor delivery tracker with packet versions and confirmations.",
     "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
     "photo": "/confirmed-services/post-closing-investor-delivery.jpg",
-    "alt": "An anonymous workstation between appointments"
+    "alt": "An anonymous workstation between appointments",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Use the investor checklist, approved file versions, delivery method and acceptance requirements. Identify which missing materials can be tracked after delivery.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "A dispatch receipt, acceptance from the recipient and final recorded copy describe different events. Keep each visible until the applicable requirement is cleared by the authorized owner."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return an indexed delivery packet and log of submitted, accepted and still-open items.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A delivered package is acknowledged except for one document identified as unreadable. Request the approved replacement and keep acceptance pending.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "trailing-document-management": {
     "title": "Settlement Package & Trailing Document Management",
@@ -95,7 +287,39 @@
     "deliverable": "A trailing-document register with expected dates, actions and confirmations.",
     "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
     "photo": "/confirmed-services/trailing-document-management.jpg",
-    "alt": "An informal walk-through in the working space"
+    "alt": "An informal walk-through in the working space",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Collect the trailing item list, recording status, requested formats and due dates. Link each open item to the closed transaction.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "A dispatch receipt, acceptance from the recipient and final recorded copy describe different events. Keep each visible until the applicable requirement is cleared by the authorized owner."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a trailing document register with verified closure evidence and aged exceptions.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "The record number is available but the certified copy has not arrived. Track the two states separately and assign the next follow-up.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "real-estate-transaction-management-services": {
     "title": "Closing Process Management and Transaction Coordination Services",
@@ -109,7 +333,39 @@
     "deliverable": "A transaction file index with milestones, documents and pending decisions.",
     "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
     "photo": "/confirmed-services/real-estate-transaction-management-services.jpg",
-    "alt": "Looking up a reference before making a decision"
+    "alt": "Looking up a reference before making a decision",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Agree on transaction milestones, the source for contract dates and transaction team responsibilities. Set approval rules for timeline changes and external communications.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Assign dates, file versions and the next contact in the same system your team uses for the milestone tracker. A changed date needs an owner and confirmation before others rely on it."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a milestone tracker, accurate file links and decisions needing the authorized party.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "An amendment shifts one deadline while a related inspection hold remains in place. Document both and ask the responsible agent to confirm the schedule.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "real-estate-transaction-management-phoenix": {
     "title": "Full Transaction Management from Contract to Close",
@@ -123,7 +379,39 @@
     "deliverable": "A Phoenix transaction worklist using the actual file terms and assigned parties.",
     "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
     "photo": "/confirmed-services/real-estate-transaction-management-phoenix.jpg",
-    "alt": "A practical bottleneck being resolved"
+    "alt": "A practical bottleneck being resolved",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Use the agent's approved file requirements and the actual contract schedule for the Phoenix-area transaction. Confirm provider and office ownership before sending requests.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Assign dates, file versions and the next contact in the same system your team uses for the milestone tracker. A changed date needs an owner and confirmation before others rely on it."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Give the transaction owner a current appointment and document checklist with source references.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A scheduling request assumes the closing will take place at a different office. Verify the instruction with escrow and send the confirmed location only after approval.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "buyer-s-agent-transaction-coordinator-phoenix": {
     "title": "Buyer's Agent Transaction Coordination Services",
@@ -137,7 +425,39 @@
     "deliverable": "A buyer-side checklist with milestone references, communications and handoffs.",
     "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
     "photo": "/confirmed-services/buyer-s-agent-transaction-coordinator-phoenix.jpg",
-    "alt": "One person reviewing a routine correction"
+    "alt": "One person reviewing a routine correction",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Start with executed documents, contract dates and the buyer agent's approved reminders. Capture who owns contingencies and communication to the other parties.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Assign dates, file versions and the next contact in the same system your team uses for the milestone tracker. A changed date needs an owner and confirmation before others rely on it."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a buyer-side task list with confirmations, pending milestones and open items requiring review.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A buyer asks a question about an inspection contingency. Document the question and route it to the agent without interpreting the contract.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "escrow-coordination-support": {
     "title": "Escrow and Lender Status Coordination Support",
@@ -151,7 +471,39 @@
     "deliverable": "A settlement status tracker with dated source references and next owner.",
     "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
     "photo": "/confirmed-services/escrow-coordination-support.jpg",
-    "alt": "Following up on one missing piece"
+    "alt": "Following up on one missing piece",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Work from the escrow officer's file reference, approved milestones and authorized communication list. Track incoming conditions and their supporting evidence.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Use the closed or signed transaction record as the reference when comparing working copies. Distinguish a draft, an authorized final document and a later correction in the index."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Maintain the condition tracker and current document index. The escrow officer controls conditions, disbursement and transaction instructions.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A condition is marked complete in a message but no corresponding document appears in the escrow system. Ask the named owner to confirm completion.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "loan-document-coordination": {
     "title": "Loan Document and Closing Requirements Coordination",
@@ -165,7 +517,39 @@
     "deliverable": "A loan-document worklist with completion checks and receipt evidence.",
     "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
     "photo": "/confirmed-services/loan-document-coordination.jpg",
-    "alt": "A colleague explaining one small detail"
+    "alt": "A colleague explaining one small detail",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Identify the lender-approved packet, signers, delivery instructions and document version. Maintain status for preparation, signing and receipt separately.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Use the closed or signed transaction record as the reference when comparing working copies. Distinguish a draft, an authorized final document and a later correction in the index."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a version-controlled package index and open exceptions without altering loan terms.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A revised lender packet arrives after a signing appointment is scheduled. Confirm the superseding version and alert the approved signing coordinator.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "eclose-document-delivery": {
     "title": "Hybrid and eClose Closing Package Delivery",
@@ -179,7 +563,39 @@
     "deliverable": "An electronic delivery register with permissions, versions and acknowledgments.",
     "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
     "photo": "/confirmed-services/eclose-document-delivery.jpg",
-    "alt": "A check before sending something out"
+    "alt": "A check before sending something out",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Confirm which documents can be sent through the approved electronic workflow, signer contacts and deadline. Preserve delivery and access acknowledgements.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Use the closed or signed transaction record as the reference when comparing working copies. Distinguish a draft, an authorized final document and a later correction in the index."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return delivery events, acknowledgement and any revised documents tied to the correct version.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "One signer cannot access the electronic packet. Record the error and route the case to the closing owner for an approved fallback.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "cd-fee-reconciliation": {
     "title": "Fee Reconciliation and Loan Estimate Comparison",
@@ -193,7 +609,39 @@
     "deliverable": "A fee comparison worksheet showing document version and unresolved differences.",
     "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
     "photo": "/confirmed-services/cd-fee-reconciliation.jpg",
-    "alt": "Sorting completed and outstanding work"
+    "alt": "Sorting completed and outstanding work",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Use the approved fee worksheet, invoice references and the current disclosure version. Compare fees at line level and flag differences for an authorized reviewer.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Record the evidence for a completed check without presenting an administrative comparison as a legal or regulatory decision. The designated owner resolves questions about applicability and approval."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a fee reconciliation with source, proposed matches and unresolved differences.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "One fee appears under a different label in the settlement statement and source invoice. Capture the correspondence and ask the reviewer to confirm treatment.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "trid-compliant-cd-support": {
     "title": "Closing disclosure timing and documentation support",
@@ -207,7 +655,39 @@
     "deliverable": "A disclosure event log and evidence checklist for licensed review.",
     "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
     "photo": "/confirmed-services/trid-compliant-cd-support.jpg",
-    "alt": "Finishing the last open item before leaving"
+    "alt": "Finishing the last open item before leaving",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Collect the lender's current disclosure checklist, source fee records and approved version and timing instructions. Keep drafts and authorizations separate.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Record the evidence for a completed check without presenting an administrative comparison as a legal or regulatory decision. The designated owner resolves questions about applicability and approval."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Deliver a dated review packet and fee change log. The lender or qualified reviewer determines applicable requirements and final disclosure.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A revised fee arrives after a draft disclosure is prepared. Present the difference with its source and route timing and disclosure questions to the authorized reviewer.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "title-company-closing-support-services": {
     "title": "Closing Support Services for Real Estate Transactions",
@@ -221,7 +701,39 @@
     "deliverable": "A closing readiness checklist with confirmations and open owners.",
     "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
     "photo": "/confirmed-services/title-company-closing-support-services.jpg",
-    "alt": "The person responsible taking a call"
+    "alt": "The person responsible taking a call",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Use the title company's approved file structure, appointment schedule and checklist of pending closing items. Identify the person who can confirm clearance.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Use the closed or signed transaction record as the reference when comparing working copies. Distinguish a draft, an authorized final document and a later correction in the index."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Maintain document indexing, scheduled activities and open issues with assigned owners.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A provider sends an updated report with a new exception. Preserve the earlier version and route the new exception to the title professional.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "transaction-file-audit-for-compliance": {
     "title": "Transaction File Audit and Compliance Review",
@@ -235,7 +747,39 @@
     "deliverable": "An audit checklist and exception log with source and decision status.",
     "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
     "photo": "/confirmed-services/transaction-file-audit-for-compliance.jpg",
-    "alt": "Checking a discrepancy against a second source"
+    "alt": "Checking a discrepancy against a second source",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Review approved checklist items against the authorized file. Record the evidence for each check, plus missing signatures, unclear versions and unresolved dates.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Record the evidence for a completed check without presenting an administrative comparison as a legal or regulatory decision. The designated owner resolves questions about applicability and approval."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a file review index, exception log and any approved correction history. The responsible reviewer determines compliance.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "Two copies of an acknowledgement show different signing dates. Capture both and refer the inconsistency to the designated reviewer.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "transaction-coordination-for-closing-attorneys": {
     "title": "Attorney-Supervised Closing Transaction Coordination",
@@ -249,7 +793,39 @@
     "deliverable": "A coordination timeline with original references, owners and open requests.",
     "owner": "The licensed agent or transaction owner confirms instructions, deadlines and commitments. Support prepares, tracks and routes records.",
     "photo": "/confirmed-services/transaction-coordination-for-closing-attorneys.jpg",
-    "alt": "Someone retrieving an item from its normal storage"
+    "alt": "Someone retrieving an item from its normal storage",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Use counsel's approved document list, secure communication routes, transaction timeline and assigned contacts. Record assignments and deadlines without making legal decisions.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Assign dates, file versions and the next contact in the same system your team uses for the milestone tracker. A changed date needs an owner and confirmation before others rely on it."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a restricted case index and current action log for counsel's review.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "An amendment arrives with conflicting instructions about timing. Record the conflict and ask the attorney or authorized file owner to direct next steps.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "post-closing-audit-and-reconciliation": {
     "title": "Post-Closing Audit and Reconciliation Support",
@@ -263,7 +839,39 @@
     "deliverable": "A post-closing audit packet with references, exceptions and sign-off record.",
     "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
     "photo": "/confirmed-services/post-closing-audit-and-reconciliation.jpg",
-    "alt": "Preparing an item for handoff"
+    "alt": "Preparing an item for handoff",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Compare the approved closing checklist with signed and delivered records. Tie disbursement evidence and final documents to the authorized ledger where assigned.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Record the evidence for a completed check without presenting an administrative comparison as a legal or regulatory decision. The designated owner resolves questions about applicability and approval."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Deliver a tied set of records and exceptions with dates, evidence and approval status.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A fee shown as settled has a separate later correction. Present both source records and ask the authorized reviewer whether reconciliation can be closed.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "notary-appointment-scheduling": {
     "title": "Notary Appointment Scheduling Coordination for Closings",
@@ -277,7 +885,39 @@
     "deliverable": "A signing appointment tracker with time, location and confirmations.",
     "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
     "photo": "/confirmed-services/notary-appointment-scheduling.jpg",
-    "alt": "A brief question between two colleagues"
+    "alt": "A brief question between two colleagues",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Confirm the signing packet, authorized notary contact, location, time zone, access instructions and requirements set by the closing owner.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Use the closed or signed transaction record as the reference when comparing working copies. Distinguish a draft, an authorized final document and a later correction in the index."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return the confirmation, reminder and pending exceptions to the assigned closing owner.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "One signer requests an appointment change after the document delivery window. Confirm availability with the notary and seek approval for changing the schedule.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "assignment-and-trustee-substitution-services": {
     "title": "Assignment & Substitution of Trustee Services",
@@ -340,7 +980,39 @@
     "deliverable": "A deed recording tracker with submitted, confirmed and unresolved status.",
     "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
     "photo": "/refresh-20261113/services.webp",
-    "alt": "Real estate operations staff working with transaction materials"
+    "alt": "Real estate operations staff working with transaction materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Collect the authorized document, submission reference, approved recording location and responsible follow-up contact. Separate pending delivery from recording acceptance.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "A dispatch receipt, acceptance from the recipient and final recorded copy describe different events. Keep each visible until the applicable requirement is cleared by the authorized owner."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return the recording status and instrument reference or outstanding rejection reason. Qualified staff decide document corrections.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A recorder returns the packet with a reason for rejection. Preserve the notice and send it to the authorized preparer before resubmission.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "reo-bank-owned-escrow": {
     "title": "Bank-Owned Property (REO) Escrow Management",
@@ -354,7 +1026,39 @@
     "deliverable": "An REO file status tracker with lender-specific requirements and owners.",
     "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
     "photo": "/refresh-20261113/research.webp",
-    "alt": "Real estate operations staff working with transaction materials"
+    "alt": "Real estate operations staff working with transaction materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Start from the asset owner's approved checklist, escrow contact and contract dates. Keep bank approvals, title questions and transaction communication traceable.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Use the closed or signed transaction record as the reference when comparing working copies. Distinguish a draft, an authorized final document and a later correction in the index."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return an REO milestone and document log with lender or escrow owners assigned.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A vendor invoice arrives while the owner approval for a related item is pending. Index both and route the outstanding decision without treating the file as clear.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "hmda-audit-support": {
     "title": "HMDA and Data Integrity Audits",
@@ -368,7 +1072,39 @@
     "deliverable": "A data integrity reconciliation file with supporting references and dispositions.",
     "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
     "photo": "/refresh-20261113/blog.webp",
-    "alt": "Real estate operations staff working with transaction materials"
+    "alt": "Real estate operations staff working with transaction materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Use the compliance team's approved scope, data dictionary, sample criteria and access roles. Record source field comparison and record exceptions in the authorized system.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Record the evidence for a completed check without presenting an administrative comparison as a legal or regulatory decision. The designated owner resolves questions about applicability and approval."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Provide a restricted validation log and supporting references. The qualified reporting team controls applicability and filing.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A data field differs between the source loan system and the draft reporting file. Flag both values and send it to the compliance owner for determination.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "tract-and-subdivision-escrow": {
     "title": "Builder and Developer Tract/Subdivision Escrow Support",
@@ -382,7 +1118,39 @@
     "deliverable": "A subdivision closing status register with unit-level milestones and holds.",
     "owner": "The authorized escrow, title, lender or notary owner controls signing, settlement, money movement and official filings.",
     "photo": "/images/editorial/services-closing-workflow.jpg",
-    "alt": "Real estate operations staff working with transaction materials"
+    "alt": "Real estate operations staff working with transaction materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Link each transaction to the approved project, lot and phase identifiers. Track shared documents separately from conditions specific to individual lots.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Use the closed or signed transaction record as the reference when comparing working copies. Distinguish a draft, an authorized final document and a later correction in the index."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return a lot-level status register with shared dependencies and outstanding approvals.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "A document applies to only one phase but appears in a broader project packet. Confirm scope with the project escrow owner before linking it to other lots.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "relocation-escrow-services": {
     "title": "Relocation Transaction Escrow Coordination",
@@ -445,7 +1213,39 @@
     "deliverable": "A dispute record with timeline, evidence, assigned owner and next review date.",
     "owner": "The responsible reviewer, licensed professional or counsel decides compliance treatment, legal questions and dispute resolution.",
     "photo": "/images/editorial/research-closing-analysis.jpg",
-    "alt": "Real estate operations staff working with transaction materials"
+    "alt": "Real estate operations staff working with transaction materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Build a chronology from dated documents, messages and transaction milestones. Label disputed statements separately from approved records and identify each decision owner.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "Record the evidence for a completed check without presenting an administrative comparison as a legal or regulatory decision. The designated owner resolves questions about applicability and approval."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Provide a neutral case file showing facts, open questions and evidence. Counsel or the authorized party handles interpretation and resolution.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "Two parties disagree over whether a request was submitted before a deadline. Index both accounts and the original communication evidence for the authorized reviewer.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   },
   "real-estate-database-creation": {
     "title": "Real Estate Database Creation and Maintenance",
@@ -459,6 +1259,38 @@
     "deliverable": "An indexed transaction data set with validation notes and exception records.",
     "owner": "The designated file owner approves delivery and retention. Support organizes versions and follows the approved custody procedures.",
     "photo": "/refresh-20261113/bacolod-team.png",
-    "alt": "Real estate operations staff working with transaction materials"
+    "alt": "Real estate operations staff working with transaction materials",
+    "editorial": {
+      "sections": [
+        {
+          "heading": "Set up a reviewable transaction file",
+          "paragraphs": [
+            "Agree on source records, property identifiers, contact roles, field definitions and access. Use stable external IDs to maintain relationships through updates.",
+            "Begin with a transaction where the file owner can show the current approved checklist and a completed example. Agree which deadlines come from executed documents, which can be treated as working estimates and who confirms any change. Create an index that connects the transaction reference, responsible party and latest document version early in the work.",
+            "A dispatch receipt, acceptance from the recipient and final recorded copy describe different events. Keep each visible until the applicable requirement is cleared by the authorized owner."
+          ]
+        },
+        {
+          "heading": "Tie the handoff to the approved record",
+          "paragraphs": [
+            "Return field mappings, validation results and an owner for each unresolved record or schema decision.",
+            "When you hand off the file, include the event or document that supports each completed step. Assign the remaining items to an authorized owner with the next date and the information they need. Keep delivery, receipt and acceptance distinct so the reviewer knows whether a task ended or moved into someone else's queue."
+          ]
+        },
+        {
+          "heading": "Work through a missing or conflicting item",
+          "paragraphs": [
+            "An address changed formatting after a data import. Verify the underlying property identifier and hold uncertain record merges for review.",
+            "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        }
+      ],
+      "questions": [
+        {
+          "question": "What should we share to scope the opening assignment?",
+          "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        }
+      ]
+    }
   }
 }
