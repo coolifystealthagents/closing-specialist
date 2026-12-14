@@ -1,0 +1,74 @@
+{
+  "closing-checklist-support": {
+    "heading": "Find the item holding up a closing packet",
+    "paragraphs": [
+      "The checklist shows a required document as received, while the reviewer still needs its final version. Check the latest file against the item’s agreed acceptance criteria and record the version and review state in one place. Assign the open verification to the person responsible for accepting it.",
+      "Share a dated checklist before the next status call, with separate entries for evidence received and sign-off recorded. The closing owner can then see which items affect readiness and who is handling the remaining work."
+    ],
+    "question": "What evidence belongs beside a completed item?",
+    "answer": "Add the accepted version or review reference, the person who confirmed acceptance, and the date recorded."
+  },
+  "closing-exception-follow-up": {
+    "heading": "Keep a repeated exception tied to its decision history",
+    "paragraphs": [
+      "Two document reviews surface the same discrepancy after a revised file is received. Compare the open exception with the new version and its earlier correspondence. Update the record with what changed, which question remains open, and who can resolve it.",
+      "Send the closing lead a summary with source references and the next decision date. If the exception affects the schedule, link it to the relevant milestone so the owner can update the plan. Preserve prior follow-up attempts in the same queue."
+    ],
+    "question": "When should a previously resolved item reopen?",
+    "answer": "When new evidence changes the basis of the earlier disposition, give the accountable reviewer the original decision and the new information."
+  },
+  "closing-file-preparation": {
+    "heading": "Assemble a review packet with a clear version trail",
+    "paragraphs": [
+      "A signed file and a late draft have nearly identical names. Gather the approved sources, record which copy was supplied and when, and ask the closing owner to identify the operative version. Build the review packet once the correct file is confirmed.",
+      "Include a file index with the expected document names, version dates, and review status. Any open item gets an owner and the next check time. The authorized reviewer can locate the current copy from the index and still trace earlier correspondence if needed."
+    ],
+    "question": "Can an incomplete packet be sent for review?",
+    "answer": "Follow the owner’s instructions and mark the open items conspicuously so the reviewer can tell what remains outstanding."
+  },
+  "date-milestone-tracking": {
+    "heading": "Update downstream dates after a confirmed change",
+    "paragraphs": [
+      "An approved change moves a prerequisite and may affect the dates for review and signing. Record the source and prior milestone, ask the authorized owner to confirm the dependent schedule, and update each agreed date in the team’s tracking system.",
+      "The next status update shows the confirmed dates, items awaiting agreement, and parties who need to acknowledge the change. Record the effective date and the decision owner so the team can reconstruct the timeline at closing."
+    ],
+    "question": "How do you show an unconfirmed date?",
+    "answer": "Mark it as proposed, source it to the current request, and set a follow-up with the person who confirms the schedule."
+  },
+  "document-coordination": {
+    "heading": "Handle a packet revision without losing prior comments",
+    "paragraphs": [
+      "A party sends a replacement page after reviewers have started annotating the packet. Check the new version and affected pages, then ask the document owner whether reviewers should resume on the revised file or reconcile existing comments first.",
+      "The handoff contains links to the previous and proposed versions, the changes identified, and the reviewers who need an update. After the owner confirms the replacement, update the shared index and communicate the action through the agreed channel."
+    ],
+    "question": "How do reviewers identify the current copy?",
+    "answer": "Use the authorized file index with the version and review state beside each document and an accountable owner for open questions."
+  },
+  "post-closing-records": {
+    "heading": "Prepare a file that can be retrieved after the transaction",
+    "paragraphs": [
+      "A final report arrives after the packet has moved into storage. Verify its transaction reference and required retention location, update the controlled index, and flag any mismatch in an expected confirmation for the record owner.",
+      "The archive summary shows the final packet, permissions owner, and any follow-up still pending. Check that authorized staff can locate a sample of indexed records through the agreed path. Record the final disposition once the owner confirms completeness."
+    ],
+    "question": "How are documents received after archival handled?",
+    "answer": "Link them to the original transaction with their receipt date and source, and log the approved archive update in the file history."
+  },
+  "signing-appointment-coordination": {
+    "heading": "Confirm an appointment when one participant changes plans",
+    "paragraphs": [
+      "A signing party asks for a new time after the appointment is confirmed. Check the approved signing method, time zone, and required participants before suggesting options. Give the closing owner any scheduling constraint or outstanding document that could affect feasibility.",
+      "Once approved, update the official invitation and confirm the new time with the necessary parties using approved channels. Leave a clear handoff for the signing owner with the current appointment, contact route, and any unconfirmed prerequisite."
+    ],
+    "question": "Who handles questions about signing requirements?",
+    "answer": "The authorized signing or closing professional confirms requirements. The coordinator records the instruction and carries out the approved scheduling steps."
+  },
+  "stakeholder-updates": {
+    "heading": "Give each stakeholder the status they can act on",
+    "paragraphs": [
+      "A file is moving through review, but one outside party needs only appointment details and an internal reviewer owns an unresolved item. Build the update from verified milestones and share the appropriate details with each approved recipient.",
+      "The internal record shows what was sent, the next checkpoint, and the decision owner for every flagged item. When a date is still provisional, label it and say who will confirm it. Capture replies in the status tracker so the next update reflects them."
+    ],
+    "question": "What if two stakeholders provide different statuses?",
+    "answer": "Record the source and time of each update and send the discrepancy to the authorized owner for confirmation before circulating a final status."
+  }
+}
