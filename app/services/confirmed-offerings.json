@@ -35,6 +35,13 @@
             "A lender requires a recorded item that is still pending with the recorder. Report its known status and retain the submission reference.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Trace a returned package to the outstanding item",
+          "paragraphs": [
+            "A file is returned for one missing acknowledgment while its other documents have cleared review. Record the exact requirement and source without reopening unrelated checks.",
+            "Return the open item, assigned owner and delivery window. Mark the exception closed only after the receiving reviewer confirms acceptance."
+          ]
         }
       ],
       "questions": [
@@ -81,6 +88,13 @@
             "A corrected document arrives after the archived packet is shared. Preserve the approved versions and ask the record owner whether the new version requires distribution.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Record who approved access to the current file",
+          "paragraphs": [
+            "A team member requests a closing packet after the archive owner has changed. Check the authorized access process and identify the current version without changing permissions on your own.",
+            "Give the records owner the request, destination and current status. Record the access decision and any follow-up through the designated system."
+          ]
         }
       ],
       "questions": [
@@ -126,6 +140,13 @@
           "paragraphs": [
             "A search finds two instruments with similar party names. Verify the instrument and property information before attaching a result.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Give the requester a source record they can locate again",
+          "paragraphs": [
+            "Two filings look similar but carry different official references. Compare the transaction identifiers and date against the authorized request before preparing the review copy.",
+            "Return the recorded reference, retrieval source and any item still unconfirmed. The authorized reviewer determines whether the copy is suitable for the file."
           ]
         }
       ],
@@ -181,6 +202,13 @@
             "Prepare a revision record the agent can review quickly. Include the affected document and version, the time it was received, the authorized delivery channel, and which acknowledgment is expected. Track the status as received, approved for delivery, sent, or acknowledged according to the brokerage’s checklist. Retain earlier versions and delivery receipts in the approved file.",
             "When the file moves to the next coordinator, give them the current packet index and a short list of outstanding responses. A separate checklist line for each recipient helps the agent distinguish a missing acknowledgment from a document that still needs approval. Route questions about the disclosures or required follow-up to the licensed agent."
           ]
+        },
+        {
+          "heading": "Carry disclosure updates through authorized distribution",
+          "paragraphs": [
+            "A seller sends a revised disclosure after a prior packet was distributed. Capture the affected version and ask the listing agent to confirm who needs the current copy.",
+            "Update the delivery and acknowledgment log after approval. Preserve the original record and show any recipients whose review remains outstanding."
+          ]
         }
       ],
       "questions": [
@@ -231,6 +259,13 @@
             "A buyer's update conflicts with a closing date shared by escrow. Record both sources and ask the responsible party to approve the correct date.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Reconcile competing answers before distributing a status",
+          "paragraphs": [
+            "Two parties respond with different dates after a file change. Preserve their dated messages and identify which participant owns the final confirmation.",
+            "Give the transaction owner the competing instructions and the affected recipients. Distribute the confirmed result through the approved channel after the decision."
+          ]
         }
       ],
       "questions": [
@@ -276,6 +311,13 @@
           "paragraphs": [
             "A delivered package is acknowledged except for one document identified as unreadable. Request the approved replacement and keep acceptance pending.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Keep an investor condition linked to its response",
+          "paragraphs": [
+            "A delivery portal asks for a revised attachment after the initial package is sent. Identify the exact condition, approved source and responsible reviewer before preparing the response.",
+            "Track the file, delivery confirmation and current investor acknowledgment. Give the delivery lead a next check for unresolved items."
           ]
         }
       ],
@@ -323,6 +365,13 @@
             "The record number is available but the certified copy has not arrived. Track the two states separately and assign the next follow-up.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Distinguish a requested document from an accepted return",
+          "paragraphs": [
+            "A trailing item shows as requested in one system and received in another. Verify what was delivered, record its version and ask the designated reviewer to confirm acceptance.",
+            "Give the closing owner a tracker with the source request, latest evidence and follow-up. Do not close the obligation until the review is documented."
+          ]
         }
       ],
       "questions": [
@@ -368,6 +417,13 @@
           "paragraphs": [
             "An amendment shifts one deadline while a related inspection hold remains in place. Document both and ask the responsible agent to confirm the schedule.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Track the decision where the schedule changes",
+          "paragraphs": [
+            "A confirmed file change affects review and signing tasks owned by different people. Record the original and revised instruction and identify which dates still need confirmation.",
+            "Give the transaction owner a current status sheet with source, task owner and next checkpoint. Use their approved directions for all external updates."
           ]
         }
       ],
@@ -424,6 +480,13 @@
             "As the residential signing approaches, check its appointment, packet status, and approved contact routes. For the commercial file, record the outstanding reviewer, expected document version, and decision date. If one file’s timing shifts, identify the notes and appointments affected and ask the appropriate owner to confirm the changes before updating the schedule.",
             "Give the brokerage a portfolio view with one brief line per file and a link to its working checklist. A useful weekly review shows the next confirmed milestone, the owner of each unresolved item, and the next date to check it. Keep the details for each transaction in its own authorized record, where the licensed agent or designated specialist can verify them."
           ]
+        },
+        {
+          "heading": "Keep a regional portfolio view grounded in each file",
+          "paragraphs": [
+            "Several Phoenix files have adjacent dates for review and signing. Confirm the milestones on each approved timeline and list only verified dates in the shared view.",
+            "The brokerage receives one current action per file, its named owner and the supporting reference. Local transaction decisions remain with authorized parties."
+          ]
         }
       ],
       "questions": [
@@ -473,6 +536,13 @@
           "paragraphs": [
             "A buyer asks a question about an inspection contingency. Document the question and route it to the agent without interpreting the contract.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Keep buyer-side tasks tied to their confirmed milestones",
+          "paragraphs": [
+            "A buyer-side appointment moves while another file event remains unchanged. Confirm the controlling instruction with the agent and update only the affected checklist entries.",
+            "Give the agent a current timeline, recipients who need an update and any prerequisite still pending. The licensed agent confirms contractual dates and commitments."
           ]
         }
       ],
@@ -528,6 +598,13 @@
             "Put the request, source document version, latest confirmed status, and responsible recipient in one settlement tracker. If the item is discussed on a call, add the confirmed action afterward with the date and the appropriate owner. Circulate the approved summary to the parties who need it and record when an expected acknowledgment should be checked.",
             "Before reporting that closing preparations can proceed, give the escrow officer a status summary organized by the decisions still needed. Show which entries could affect appointments and which follow-ups can be handled administratively. The officer determines readiness and confirms any instruction the coordination team should relay. Keep the supporting material in the authorized transaction file."
           ]
+        },
+        {
+          "heading": "Give the escrow owner one verified status per prerequisite",
+          "paragraphs": [
+            "Lender and title updates arrive at different times with different references to the same condition. Record the source and date of each, then ask the escrow owner which status should be used.",
+            "Return a tracker with confirmed progress, unresolved differences and the next checkpoint. Keep authorized instructions separate from pending status updates."
+          ]
         }
       ],
       "questions": [
@@ -578,6 +655,13 @@
             "A revised lender packet arrives after a signing appointment is scheduled. Confirm the superseding version and alert the approved signing coordinator.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Reconcile a late loan document with the review list",
+          "paragraphs": [
+            "A document arrives after the closing packet has entered review. Verify which checklist item it satisfies and ask the lender or authorized reviewer whether it supersedes an existing copy.",
+            "Give the closing owner the revised index, affected recipients and pending review requirement. Keep prior versions traceable in the authorized file."
+          ]
         }
       ],
       "questions": [
@@ -623,6 +707,13 @@
           "paragraphs": [
             "One signer cannot access the electronic packet. Record the error and route the case to the closing owner for an approved fallback.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Reconcile the delivered packet with the authorized package",
+          "paragraphs": [
+            "A digital delivery acknowledgment covers fewer files than expected. Check the approved package list against its confirmation record and route the missing acceptance to the delivery owner.",
+            "Document the packet version, recipient and times for sent and acknowledged. The authorized closing professional decides whether the file can proceed."
           ]
         }
       ],
@@ -670,6 +761,13 @@
             "One fee appears under a different label in the settlement statement and source invoice. Capture the correspondence and ask the reviewer to confirm treatment.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Record a fee difference against the exact source line",
+          "paragraphs": [
+            "A comparison shows an amount changed between the loan estimate and the current closing disclosure. Preserve the document versions, affected line and difference for the lender’s review.",
+            "Provide the reviewer a dated comparison linked to the source records. The authorized professional decides what correction or communication is appropriate."
+          ]
         }
       ],
       "questions": [
@@ -715,6 +813,13 @@
           "paragraphs": [
             "A revised fee arrives after a draft disclosure is prepared. Present the difference with its source and route timing and disclosure questions to the authorized reviewer.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Track disclosure delivery and acknowledgment as separate steps",
+          "paragraphs": [
+            "A disclosure was sent after an authorized revision but its acknowledgment is still pending. Record the approved version, delivery time and evidence reference.",
+            "Give the lender or closing professional a current status and unresolved question. The authorized owner decides timing requirements and any corrective action."
           ]
         }
       ],
@@ -762,6 +867,13 @@
             "A provider sends an updated report with a new exception. Preserve the earlier version and route the new exception to the title professional.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Keep title review and closing readiness visible separately",
+          "paragraphs": [
+            "A title update arrives before a separate closing prerequisite is cleared. Record both statuses and their reviewers so an accepted title item does not appear to complete the whole checklist.",
+            "Send the title lead the latest evidence and open decision. The authorized owner confirms readiness and any instructions to communicate."
+          ]
         }
       ],
       "questions": [
@@ -807,6 +919,13 @@
           "paragraphs": [
             "Two copies of an acknowledgement show different signing dates. Capture both and refer the inconsistency to the designated reviewer.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Give the reviewer a source for each checklist disposition",
+          "paragraphs": [
+            "A file audit shows a task marked complete without an associated confirmation. Link available evidence to the specific check and escalate unsupported statuses to the owner.",
+            "Return a dated exception index with sample results and open questions. Compliance or legal owners interpret the requirements and approve dispositions."
           ]
         }
       ],
@@ -854,6 +973,13 @@
             "An amendment arrives with conflicting instructions about timing. Record the conflict and ask the attorney or authorized file owner to direct next steps.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Make attorney review easy to complete within the file",
+          "paragraphs": [
+            "A supervising attorney needs a final signature record and the approved version of a supporting document. Identify both entries and flag any missing acknowledgment in the index.",
+            "Return the packet through the approved matter workspace. The attorney decides interpretation, required corrections and official instructions."
+          ]
         }
       ],
       "questions": [
@@ -899,6 +1025,13 @@
           "paragraphs": [
             "A fee shown as settled has a separate later correction. Present both source records and ask the authorized reviewer whether reconciliation can be closed.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Separate a final packet variance from a missing receipt",
+          "paragraphs": [
+            "A post-close checklist shows a file delivered, but the expected receipt is missing. Confirm what was transmitted and ask the receiving team to verify acceptance under the approved process.",
+            "Return the evidence index and any difference the post-closing owner still needs to review. Preserve dates and versions needed to reconstruct the handoff."
           ]
         }
       ],
@@ -946,6 +1079,13 @@
             "One signer requests an appointment change after the document delivery window. Confirm availability with the notary and seek approval for changing the schedule.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Confirm the authorized appointment details after a change",
+          "paragraphs": [
+            "A signer asks to move a confirmed appointment. Check the approved signing instructions and availability of required participants before proposing new times.",
+            "After the signing owner approves the change, update the official invitation and record any acknowledgment still pending. Route legal and signing requirements to the authorized professional."
+          ]
         }
       ],
       "questions": [
@@ -990,6 +1130,13 @@
           "paragraphs": [
             "A certificate in the approved package uses a different reference from the current cover sheet. The coordinator logs the discrepancy, attaches the source locations, and marks the file pending review. The title or legal owner confirms the correct reference and authorizes the revised version. A later recording confirmation is linked to that authorized version.",
             "The handoff can include the current file index, signed-copy status, review approvals, submission evidence, and the item history. Retain the effective version, owner and due date of unresolved items so a second reviewer can continue the follow-up."
+          ]
+        },
+        {
+          "heading": "Keep a document version linked to the authorized review",
+          "paragraphs": [
+            "A revised assignment packet arrives while an earlier version is awaiting review. Record the source, version and affected file reference before asking the authorized professional which version is operative.",
+            "Give the reviewer a dated index and the outstanding confirmation. Keep recording and interpretation with the designated owner."
           ]
         }
       ],
@@ -1041,6 +1188,13 @@
             "A recorder returns the packet with a reason for rejection. Preserve the notice and send it to the authorized preparer before resubmission.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Follow an open recording reference without assuming acceptance",
+          "paragraphs": [
+            "A document is submitted and a tracking reference appears, but the official acknowledgment has not arrived. Record the transmission and owner’s next check in the controlled checklist.",
+            "Give the authorized professional the current status and reference, and route any rejection or correction to them. Update the record once acceptance is confirmed."
+          ]
         }
       ],
       "questions": [
@@ -1086,6 +1240,13 @@
           "paragraphs": [
             "A vendor invoice arrives while the owner approval for a related item is pending. Index both and route the outstanding decision without treating the file as clear.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Track approval dependencies in a bank-owned file",
+          "paragraphs": [
+            "A lender asks for a revision after the transaction packet is prepared. Link the requested change and authorized signer status before updating the working checklist.",
+            "Send the escrow lead the affected packet version, delivery time and outstanding response. Keep approval and funds decisions with the authorized parties."
           ]
         }
       ],
@@ -1133,6 +1294,13 @@
             "A data field differs between the source loan system and the draft reporting file. Flag both values and send it to the compliance owner for determination.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Preserve the values behind a data review exception",
+          "paragraphs": [
+            "A field in a review export does not match the approved source file. Record the field, file versions and applicable account reference for the responsible reviewer.",
+            "Provide the review owner a traceable comparison and the current disposition. Compliance staff determine reporting interpretation and any correction."
+          ]
         }
       ],
       "questions": [
@@ -1179,6 +1347,13 @@
             "A document applies to only one phase but appears in a broader project packet. Confirm scope with the project escrow owner before linking it to other lots.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Track the common requirement and lot-specific evidence",
+          "paragraphs": [
+            "Several lots share a program checklist, but one needs a separate document confirmation. Keep the community reference visible without assigning a shared status to every lot.",
+            "Return a lot-level tracker with current documents, acknowledgments and next owner. The escrow professional decides which condition applies to each file."
+          ]
         }
       ],
       "questions": [
@@ -1223,6 +1398,13 @@
           "paragraphs": [
             "An employee’s travel plan changes while an employer reimbursement confirmation is still outstanding. The coordinator updates the administrative calendar, notes which meeting and document milestones could be affected, and routes the pending confirmation to the authorized employer contact. The settlement lead receives the source, existing dates, and suggested review time without a new promise being made.",
             "A reviewer receives the current file index, outstanding requests by owner, approaching milestones, and the history of approved schedule changes. Mark a milestone complete from its approved source and keep any late confirmation tied to the original request."
+          ]
+        },
+        {
+          "heading": "Keep relocation program instructions and transaction status connected",
+          "paragraphs": [
+            "A relocation coordinator requests a status update while an escrow item is awaiting review. Verify the prescribed point of contact and confirmed transaction status before preparing the response.",
+            "Record the source, recipient and unresolved work in the approved tracker. The escrow owner confirms what information can be shared and when."
           ]
         }
       ],
@@ -1274,6 +1456,13 @@
             "Two parties disagree over whether a request was submitted before a deadline. Index both accounts and the original communication evidence for the authorized reviewer.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Put both versions of a disputed instruction in one review file",
+          "paragraphs": [
+            "Two parties describe a closing change differently. Collect their dated references and identify which point of the schedule or document is disputed, before circulating a confirmed update.",
+            "Give the authorized transaction owner the issue, records and latest promised update. Leave the legal or contractual decision with the designated professional."
+          ]
         }
       ],
       "questions": [
@@ -1319,6 +1508,13 @@
           "paragraphs": [
             "An address changed formatting after a data import. Verify the underlying property identifier and hold uncertain record merges for review.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
+          ]
+        },
+        {
+          "heading": "Link record changes to a stable transaction ID",
+          "paragraphs": [
+            "An import includes two records for the same property with different transaction references. Compare the approved identifiers and give uncertain matches a separate review status.",
+            "Return a cleanup list showing fields changed, source date and approval owner. Test the updated database with a sample of records before releasing it to the team."
           ]
         }
       ],

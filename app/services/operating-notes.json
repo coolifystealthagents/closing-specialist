@@ -6,7 +6,14 @@
       "Share a dated checklist before the next status call, with separate entries for evidence received and sign-off recorded. The closing owner can then see which items affect readiness and who is handling the remaining work."
     ],
     "question": "What evidence belongs beside a completed item?",
-    "answer": "Add the accepted version or review reference, the person who confirmed acceptance, and the date recorded."
+    "answer": "Add the accepted version or review reference, the person who confirmed acceptance, and the date recorded.",
+    "followThrough": {
+      "heading": "Track a prerequisite that is received but unreviewed",
+      "paragraphs": [
+        "A required document arrives near closing but the designated reviewer has not accepted it. Log its received state and do not mark the related prerequisite complete until the reviewer confirms it.",
+        "Give the closing lead a short list of outstanding decisions and affected milestones. Keep the document reference beside the owner who can close each item."
+      ]
+    }
   },
   "closing-exception-follow-up": {
     "heading": "Keep a repeated exception tied to its decision history",
@@ -15,7 +22,14 @@
       "Send the closing lead a summary with source references and the next decision date. If the exception affects the schedule, link it to the relevant milestone so the owner can update the plan. Preserve prior follow-up attempts in the same queue."
     ],
     "question": "When should a previously resolved item reopen?",
-    "answer": "When new evidence changes the basis of the earlier disposition, give the accountable reviewer the original decision and the new information."
+    "answer": "When new evidence changes the basis of the earlier disposition, give the accountable reviewer the original decision and the new information.",
+    "followThrough": {
+      "heading": "Keep each exception open until its owner confirms the outcome",
+      "paragraphs": [
+        "A revised packet clears one of two outstanding issues. Link the revised document to the correct exception and preserve the earlier record for the issue still under review.",
+        "Return a current exception list with source, reviewer and next decision date. The transaction owner confirms any change to the plan."
+      ]
+    }
   },
   "closing-file-preparation": {
     "heading": "Assemble a review packet with a clear version trail",
@@ -24,7 +38,14 @@
       "Include a file index with the expected document names, version dates, and review status. Any open item gets an owner and the next check time. The authorized reviewer can locate the current copy from the index and still trace earlier correspondence if needed."
     ],
     "question": "Can an incomplete packet be sent for review?",
-    "answer": "Follow the owner’s instructions and mark the open items conspicuously so the reviewer can tell what remains outstanding."
+    "answer": "Follow the owner’s instructions and mark the open items conspicuously so the reviewer can tell what remains outstanding.",
+    "followThrough": {
+      "heading": "Review the packet index before requesting approval",
+      "paragraphs": [
+        "Several final files arrive in a different sequence from the closing checklist. Reconcile their approved references and connect signed and pending copies to their corresponding entries.",
+        "Give the closing reviewer the current packet index and the version that needs a decision. Record any missing prerequisite before scheduling further action."
+      ]
+    }
   },
   "date-milestone-tracking": {
     "heading": "Update downstream dates after a confirmed change",
@@ -33,7 +54,14 @@
       "The next status update shows the confirmed dates, items awaiting agreement, and parties who need to acknowledge the change. Record the effective date and the decision owner so the team can reconstruct the timeline at closing."
     ],
     "question": "How do you show an unconfirmed date?",
-    "answer": "Mark it as proposed, source it to the current request, and set a follow-up with the person who confirms the schedule."
+    "answer": "Mark it as proposed, source it to the current request, and set a follow-up with the person who confirms the schedule.",
+    "followThrough": {
+      "heading": "Show which reminders depend on the approved date",
+      "paragraphs": [
+        "A closing milestone changes and a prior reminder still sits in the team calendar. Confirm the new date from the authorized source and identify the reminders that depended on the old one.",
+        "Return the updated timeline and list of acknowledgments still due. Keep the signed instruction linked to the relevant milestone."
+      ]
+    }
   },
   "document-coordination": {
     "heading": "Handle a packet revision without losing prior comments",
@@ -42,7 +70,14 @@
       "The handoff contains links to the previous and proposed versions, the changes identified, and the reviewers who need an update. After the owner confirms the replacement, update the shared index and communicate the action through the agreed channel."
     ],
     "question": "How do reviewers identify the current copy?",
-    "answer": "Use the authorized file index with the version and review state beside each document and an accountable owner for open questions."
+    "answer": "Use the authorized file index with the version and review state beside each document and an accountable owner for open questions.",
+    "followThrough": {
+      "heading": "Make a replacement attachment easy to compare",
+      "paragraphs": [
+        "A signer resends a document after correcting one page. Preserve both versions and flag the page that changed for the document owner.",
+        "Give the authorized reviewer a version comparison and distribution question. Update the controlled index and recipient list after approval."
+      ]
+    }
   },
   "post-closing-records": {
     "heading": "Prepare a file that can be retrieved after the transaction",
@@ -51,7 +86,14 @@
       "The archive summary shows the final packet, permissions owner, and any follow-up still pending. Check that authorized staff can locate a sample of indexed records through the agreed path. Record the final disposition once the owner confirms completeness."
     ],
     "question": "How are documents received after archival handled?",
-    "answer": "Link them to the original transaction with their receipt date and source, and log the approved archive update in the file history."
+    "answer": "Link them to the original transaction with their receipt date and source, and log the approved archive update in the file history.",
+    "followThrough": {
+      "heading": "Index a late document with its original transaction",
+      "paragraphs": [
+        "A replacement confirmation arrives after the closing file has moved to archive. Verify the transaction reference and authorized record location before indexing the document.",
+        "Return the revised index and an owner for any unconfirmed disposition. Keep the arrival Date and the archive update reference traceable."
+      ]
+    }
   },
   "signing-appointment-coordination": {
     "heading": "Confirm an appointment when one participant changes plans",
@@ -60,7 +102,14 @@
       "Once approved, update the official invitation and confirm the new time with the necessary parties using approved channels. Leave a clear handoff for the signing owner with the current appointment, contact route, and any unconfirmed prerequisite."
     ],
     "question": "Who handles questions about signing requirements?",
-    "answer": "The authorized signing or closing professional confirms requirements. The coordinator records the instruction and carries out the approved scheduling steps."
+    "answer": "The authorized signing or closing professional confirms requirements. The coordinator records the instruction and carries out the approved scheduling steps.",
+    "followThrough": {
+      "heading": "Track confirmation when one participant changes time",
+      "paragraphs": [
+        "An appointment change reaches one signing participant but an older invitation still appears on the calendar. Verify the approved time with the signing owner and update the official records.",
+        "Return the current attendee and acknowledgment status. Route open identification, signing or contract questions to the authorized owner."
+      ]
+    }
   },
   "stakeholder-updates": {
     "heading": "Give each stakeholder the status they can act on",
@@ -69,6 +118,13 @@
       "The internal record shows what was sent, the next checkpoint, and the decision owner for every flagged item. When a date is still provisional, label it and say who will confirm it. Capture replies in the status tracker so the next update reflects them."
     ],
     "question": "What if two stakeholders provide different statuses?",
-    "answer": "Record the source and time of each update and send the discrepancy to the authorized owner for confirmation before circulating a final status."
+    "answer": "Record the source and time of each update and send the discrepancy to the authorized owner for confirmation before circulating a final status.",
+    "followThrough": {
+      "heading": "Give an approved update one current date and owner",
+      "paragraphs": [
+        "A lender asks for progress while a previous update still shows a tentative appointment. Confirm which milestone the authorized owner has signed off and who needs to receive the new status.",
+        "Record the confirmed date, remaining question and responsible owner in the approved tracker. Capture replies against the same file before the next update."
+      ]
+    }
   }
 }
