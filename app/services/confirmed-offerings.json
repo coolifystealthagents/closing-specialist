@@ -173,12 +173,24 @@
             "An addendum arrives with a proposed inspection date that differs from the current calendar. Route it for confirmation before changing reminders.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Keep a seller disclosure revision visible through delivery",
+          "paragraphs": [
+            "A seller submits an updated page after the listing agent has reviewed the disclosure packet. Log when the update arrived and link it to the packet version the agent last saw. Ask the agent to confirm whether the new page replaces that version and which recipients need to receive the revised packet.",
+            "Prepare a revision record the agent can review quickly. Include the affected document and version, the time it was received, the authorized delivery channel, and which acknowledgment is expected. Track the status as received, approved for delivery, sent, or acknowledged according to the brokerage’s checklist. Retain earlier versions and delivery receipts in the approved file.",
+            "When the file moves to the next coordinator, give them the current packet index and a short list of outstanding responses. A separate checklist line for each recipient helps the agent distinguish a missing acknowledgment from a document that still needs approval. Route questions about the disclosures or required follow-up to the licensed agent."
+          ]
         }
       ],
       "questions": [
         {
           "question": "What should we share to scope the opening assignment?",
           "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        },
+        {
+          "question": "What should the coordinator record for an acknowledgment received by phone?",
+          "answer": "Record the time, participant, approved record location, and action requested by the agent. Ask the agent which written record or confirmation is needed under the brokerage’s procedure."
         }
       ]
     }
@@ -404,12 +416,24 @@
             "A scheduling request assumes the closing will take place at a different office. Verify the instruction with escrow and send the confirmed location only after approval.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Keep concurrent Phoenix files moving through different milestones",
+          "paragraphs": [
+            "A brokerage is tracking a residential signing and a commercial document review in the same week. Prepare a separate timeline for each file using the dates and responsibilities confirmed by its transaction owner. Include the correct property reference on reminders, attachments, and status notes so a participant can tell which file an update belongs to.",
+            "As the residential signing approaches, check its appointment, packet status, and approved contact routes. For the commercial file, record the outstanding reviewer, expected document version, and decision date. If one file’s timing shifts, identify the notes and appointments affected and ask the appropriate owner to confirm the changes before updating the schedule.",
+            "Give the brokerage a portfolio view with one brief line per file and a link to its working checklist. A useful weekly review shows the next confirmed milestone, the owner of each unresolved item, and the next date to check it. Keep the details for each transaction in its own authorized record, where the licensed agent or designated specialist can verify them."
+          ]
         }
       ],
       "questions": [
         {
           "question": "What should we share to scope the opening assignment?",
           "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        },
+        {
+          "question": "How can a brokerage begin with an active Phoenix file?",
+          "answer": "Bring an approved checklist, the current transaction timeline, and the role that confirms updates. That gives the coordinator enough context to prepare a dated status report and identify the first handoff for review."
         }
       ]
     }
@@ -496,12 +520,24 @@
             "A condition is marked complete in a message but no corresponding document appears in the escrow system. Ask the named owner to confirm completion.",
             "A change often affects more than one person. Record what changed, who confirmed it and which existing instructions it supersedes before updating working deadlines or external messages. Retain both versions when they explain the transaction history. Escalate decisions about terms, funds, legal requirements or exceptions to the responsible professional."
           ]
+        },
+        {
+          "heading": "Keep title, lender, and escrow updates tied to the same condition",
+          "paragraphs": [
+            "A lender asks for an updated title document shortly before a status call. The title team has delivered a replacement, and the escrow officer is still waiting for the lender to acknowledge it. Keep the document delivery, lender acknowledgment, and condition decision as separate entries so everyone sees which step is open.",
+            "Put the request, source document version, latest confirmed status, and responsible recipient in one settlement tracker. If the item is discussed on a call, add the confirmed action afterward with the date and the appropriate owner. Circulate the approved summary to the parties who need it and record when an expected acknowledgment should be checked.",
+            "Before reporting that closing preparations can proceed, give the escrow officer a status summary organized by the decisions still needed. Show which entries could affect appointments and which follow-ups can be handled administratively. The officer determines readiness and confirms any instruction the coordination team should relay. Keep the supporting material in the authorized transaction file."
+          ]
         }
       ],
       "questions": [
         {
           "question": "What should we share to scope the opening assignment?",
           "answer": "Share the approved checklist, the file status and the person who decides exceptions. A representative redacted or authorized sample can clarify naming, deadlines and what counts as acceptance."
+        },
+        {
+          "question": "Who confirms a condition when two parties describe it differently?",
+          "answer": "Send both dated updates to the designated escrow or transaction owner, identify the specific difference, and ask for the status to use. Update reminders and distribution once the owner confirms the instruction."
         }
       ]
     }
