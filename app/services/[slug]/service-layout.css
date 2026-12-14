@@ -335,3 +335,101 @@ main :is(.nx-detail-hero, .confirmed-hero):has(> [data-service-masthead]).confir
     padding: .65rem .8rem;
   }
 }
+
+#review-packet {
+  margin-block: clamp(1.4rem, 4vw, 3.25rem);
+  scroll-margin-top: 8rem;
+}
+
+.closing-review-packet {
+  --packet-ink: #482521;
+  --packet-burgundy: #542323;
+  --packet-gold: #eabf92;
+  --packet-paper: #f7eee3;
+  --packet-border: #dec6ae;
+  min-width: 0;
+  border: 1px solid var(--packet-border);
+  border-radius: .35rem;
+  color: var(--packet-ink);
+  background: #fffdfa;
+}
+
+.closing-review-setup {
+  border-block-start: .32rem solid var(--packet-gold);
+  border-radius: .3rem .3rem 0 0;
+  padding: clamp(1.15rem, 4vw, 3.4rem);
+  color: #fffdfa;
+  background: var(--packet-burgundy);
+}
+
+.closing-review-label {
+  margin: 0 0 .5rem;
+  color: var(--packet-gold);
+  font-size: .82rem;
+  font-weight: 800;
+}
+
+.closing-review-setup h2 {
+  max-width: 26ch;
+  margin: 0 0 .85rem;
+  color: inherit;
+  font-size: clamp(1.75rem, 3vw, 3.3rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.closing-review-setup > p:last-child,
+.closing-review-reviewer p {
+  max-width: 65ch;
+  margin: 0;
+  line-height: 1.65;
+}
+
+.closing-review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.closing-review-checklist,
+.closing-review-reviewer {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 2.65rem);
+}
+
+.closing-review-checklist {
+  background: var(--packet-paper);
+}
+
+.closing-review-reviewer {
+  border-inline-start: 1px solid var(--packet-border);
+}
+
+.closing-review-grid h3 {
+  margin: 0 0 .65rem;
+  font-size: clamp(1.2rem, 2vw, 1.55rem);
+}
+
+.closing-review-checklist ul {
+  margin: 0;
+  padding-inline-start: 1.2rem;
+}
+
+.closing-review-checklist li + li {
+  margin-top: .3rem;
+}
+
+.closing-review-setup ::selection {
+  color: var(--packet-ink);
+  background: var(--packet-gold);
+}
+
+@media (max-width: 760px) {
+  .closing-review-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .closing-review-reviewer {
+    border-inline-start: 0;
+    border-block-start: 1px solid var(--packet-border);
+  }
+}
