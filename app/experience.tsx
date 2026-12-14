@@ -1,3 +1,4 @@
+import { ClosingServiceIntro, ClosingServiceReading, ClosingServiceSection } from './services/closing-service-layout';
 import { ServiceReviewPacket, ServiceReviewQuestion } from './services/service-review-packet';
 import { OperatingNotes } from "./services/OperatingNotes";
 import { ConfirmedDirectory } from './services/confirmed-offerings';
@@ -79,9 +80,111 @@ function ServiceDirectory() {
 
 export function ServicesExperience(){return <Wrap className="nx-services"><PageHero title={d.serviceHeading} intro={d.intro} image="services" label={d.brand+' / Services'}/><ServiceDirectory/><ConfirmedDirectory /><Handoff/><Story/><FAQ/><Closing/></Wrap>}
 function List({items}:{items:string[]}){return <ul className="nx-list">{items.map((x,i)=><li key={i}>{x}</li>)}</ul>}
-export function ServiceExperience({s}:{s:Service}){const editorial=serviceEditorial[s.slug];return <Wrap className="nx-detail"><script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({'@context':'https://schema.org','@type':'Service',name:s.title,description:s.description,url:'https://'+d.domain+'/services/'+s.slug,provider:{'@type':'Organization',name:d.brand}}).replace(/</g,'\\u003c')}}/><header className="nx-wrap nx-detail-hero"><a className="nx-back" href="/services">← All services</a><div className="service-layout-title" data-service-masthead="brief-and-photo"><p className="nx-label">{d.brand}</p><h1>{editorial?.[0] ?? s.title}</h1></div><div className="nx-detail-title"><p className="nx-lead">{s.description}</p><div className="nx-actions"><Action>Discuss this service</Action><Action href="#scope" quiet>Explore the scope</Action></div></div><Photo src={s.image} alt={s.alt} priority/></header><nav className="nx-wrap service-reading-nav" aria-label="On this page"><a href="#scope">Scope</a><a href="#workflow">Workflow</a><a href="#working-example">Worked example</a>{editorial && <a href="#review-handoff">Owner handoff</a>}<a href="#review-packet">Review checklist</a><a href="#service-questions">FAQ</a></nav><section className="nx-wrap nx-fit" id="scope"><div><p className="nx-label">The work in context</p><h2>{d.theme==='education'?'Support with a clear purpose.':d.theme==='closing'?'A clearer view of the file.':d.theme==='success'?'Give the relationship room.':'Make the preparation count.'}</h2></div><div><p className="nx-lead">{s.intro}</p><p className="nx-audience">Designed for {s.audience.charAt(0).toLowerCase()+s.audience.slice(1)}</p></div></section><section className="nx-scope"><div className="nx-wrap"><div className="nx-section-heading"><h2>A clear role.<br/>Useful work in return.</h2><p>Agree on the responsibilities and expected outputs before the role begins. These are the practical pieces your manager can inspect and refine.</p></div><div className="nx-scope-grid"><article><h3>What we work on</h3><List items={s.work}/></article><article><h3>What you receive</h3><List items={s.outputs}/></article></div><details className="nx-inputs" open><summary>What helps us get started</summary><List items={s.inputs}/></details></div></section><section className="nx-wrap nx-controls" id="workflow"><div><p className="nx-label">A working relationship</p><h2>Easy to follow.<br/>Easy to review.</h2><p>Good support is visible in the record. Your team should be able to trace an update, see what remains open, and understand who needs to decide.</p></div><div className="nx-control-panels"><article><h3>How we check the work</h3><List items={s.controls}/></article><article><h3>Decisions stay with you</h3><List items={s.boundaries}/></article><article><h3>A practical way to begin</h3><List items={s.workflow}/></article></div></section><section className="nx-scenarios"><div className="nx-wrap"><h2>Where this fits in the working day.</h2><div>{s.scenarios.map((x,i)=><p key={i}>{x}</p>)}</div></div></section>{editorial && <section className="nx-wrap service-review-handoff" id="review-handoff"><h2>{editorial[1]}</h2><p>{editorial[2]}</p><Action>Discuss your handoff</Action></section>}<OperatingNotes slug={s.slug} className="nx-wrap service-review-handoff" />
-<ServiceReviewPacket slug={s.slug} className="nx-wrap" />
-<section className="nx-wrap nx-faq" id="service-questions"><h2>Before we begin.</h2><div>{s.faqs.map(x=><details key={x.question}><summary>{x.question}</summary><p>{x.answer}</p></details>)}<ServiceReviewQuestion slug={s.slug} /></div></section><section className="nx-wrap nx-related"><div className="nx-section-heading"><h2>Connect the next piece.</h2><p>Explore related responsibilities that may fit naturally alongside this role.</p></div><div>{d.services.filter(x=>x.slug!==s.slug).slice(0,3).map(x=><ServiceCard s={x} key={x.slug}/>)}</div></section><Closing/></Wrap>}
+export function ServiceExperience({ s }: { s: Service }) {
+  const editorial = serviceEditorial[s.slug];
+  const sections = [
+    ['scope', 'Scope'],
+    ['workflow', 'Workflow'],
+    ['working-example', 'Worked example'],
+    ['review-handoff', 'Owner handoff'],
+    ['review-packet', 'Review checklist'],
+    ['service-questions', 'FAQ'],
+  ] as const;
+  const schema = {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    name: s.title,
+    description: s.description,
+    url: `https://${d.domain}/services/${s.slug}`,
+    provider: { '@type': 'Organization', name: d.brand },
+  };
+
+  return (
+    <Wrap className="nx-detail">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
+      <ClosingServiceIntro
+        title={editorial?.[0] ?? s.title}
+        description={s.description}
+        directoryLink={<a className="nx-back" href="/services">← All services</a>}
+        image={<Photo src={s.image} alt={s.alt} priority />}
+        actions={<>
+          <Action>Discuss this service</Action>
+          <Action href="#scope" quiet>Explore the scope</Action>
+        </>}
+      />
+      <ClosingServiceReading sections={sections}>
+        <ClosingServiceSection stage="scope" id="scope">
+          <p className="nx-label">The work in context</p>
+          <h2>A clearer view of the file.</h2>
+          <p className="nx-lead">{s.intro}</p>
+          <p className="nx-audience">Designed for {s.audience.charAt(0).toLowerCase() + s.audience.slice(1)}</p>
+          <div className="closing-scope-detail">
+            <h2>A clear role.<br />Useful work in return.</h2>
+            <p>Agree on the responsibilities and expected outputs before the role begins. These are the practical pieces your manager can inspect and refine.</p>
+            <div className="nx-scope-grid">
+              <article><h3>What we work on</h3><List items={s.work} /></article>
+              <article><h3>What you receive</h3><List items={s.outputs} /></article>
+            </div>
+            <details className="nx-inputs" open>
+              <summary>What helps us get started</summary>
+              <List items={s.inputs} />
+            </details>
+          </div>
+        </ClosingServiceSection>
+        <ClosingServiceSection stage="workflow" id="workflow">
+          <p className="nx-label">A working relationship</p>
+          <h2>Easy to follow.<br />Easy to review.</h2>
+          <p>Good support is visible in the record. Your team should be able to trace an update, see what remains open, and understand who needs to decide.</p>
+          <div className="closing-workflow-columns">
+            <div>
+              <h3>A practical way to begin</h3>
+              <ol>{s.workflow.map(step => <li key={step}>{step}</li>)}</ol>
+            </div>
+            <div><h3>How we check the work</h3><List items={s.controls} /></div>
+          </div>
+        </ClosingServiceSection>
+        <ClosingServiceSection stage="example">
+          <OperatingNotes slug={s.slug} className="closing-example-content" />
+          <div className="closing-scenario-notes">
+            <h2>Where this fits in the working day.</h2>
+            {s.scenarios.map(scenario => <p key={scenario}>{scenario}</p>)}
+          </div>
+        </ClosingServiceSection>
+        <ClosingServiceSection stage="handoff" id="review-handoff">
+          {editorial && (
+            <>
+              <h2>{editorial[1]}</h2>
+              <p>{editorial[2]}</p>
+              <Action>Discuss your handoff</Action>
+            </>
+          )}
+          {editorial ? <h3>Decisions stay with you</h3> : <h2>Decisions stay with you</h2>}
+          <List items={s.boundaries} />
+        </ClosingServiceSection>
+        <ServiceReviewPacket slug={s.slug} />
+        <ClosingServiceSection stage="faq" id="service-questions">
+          <h2>Before we begin.</h2>
+          {s.faqs.map(({ question, answer }) => (
+            <details key={question}><summary>{question}</summary><p>{answer}</p></details>
+          ))}
+          <ServiceReviewQuestion slug={s.slug} />
+        </ClosingServiceSection>
+        <section className="nx-related">
+          <div className="nx-section-heading">
+            <h2>Connect the next piece.</h2>
+            <p>Explore related responsibilities that may fit naturally alongside this role.</p>
+          </div>
+          <div>{d.services.filter(item => item.slug !== s.slug).slice(0, 3).map(item => <ServiceCard s={item} key={item.slug} />)}</div>
+        </section>
+        <ClosingServiceSection stage="contact">
+          <h2>{d.close}</h2>
+          <p>Tell us what needs attention. We’ll help you turn the work into a clear support role.</p>
+          <Action />
+        </ClosingServiceSection>
+      </ClosingServiceReading>
+    </Wrap>
+  );
+}
 export function ContactExperience({children}:{children:ReactNode}){return <Wrap className="nx-contact"><section className="nx-wrap nx-contact-grid"><aside><p className="nx-label">A free first conversation</p><h1>{d.contact}</h1><p>{d.intro}</p><div className="nx-contact-note"><h2>Start with the work.</h2><p>Tell us what takes time, where work gets stuck, and what useful support would look like.</p><ul><li>The responsibilities you want to delegate</li><li>Your systems and working hours</li><li>The person who will review the work</li></ul><strong>No complete job description needed.</strong></div></aside><div className="nx-form-panel" id="consultation-form"><h2>Book a free consultation</h2><p className="nx-form-intro">Share your details. After your request is accepted, choose a time to talk.</p>{children}<p className="nx-privacy">Your details are used to respond to your request. <a href="/privacy">Privacy Policy</a></p></div></section><Team/><Reviews/><Handoff/><FAQ/></Wrap>}
 export function AboutExperience(){return <Wrap className="nx-about"><PageHero title={d.storyHeading} intro={d.story} image="services" label={d.brand}/><Story/><Team/><Handoff/><Reviews/><Closing/></Wrap>}
 const libraryTitles={growth:['Notes for your next opportunity.','A clearer view of the market.'],closing:['A considered closing desk.','Context behind the closing.'],success:['Keep the relationship growing.','Better questions. Clearer context.'],education:['Ideas for a well-run learning day.','Evidence for thoughtful education support.']};

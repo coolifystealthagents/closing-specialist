@@ -433,3 +433,203 @@ main :is(.nx-detail-hero, .confirmed-hero):has(> [data-service-masthead]).confir
     border-block-start: 1px solid var(--packet-border);
   }
 }
+
+/* The original and specialist services share the Stakeholder Updates layout. */
+.confirmed-offering.closing-specialist-service {
+  width: 100%;
+}
+
+main .closing-service-intro .nx-photo {
+  position: relative;
+}
+
+main .closing-service-intro .service-layout-title h1 {
+  font-size: clamp(1.85rem, 3.55vw, 3.55rem) !important;
+  max-width: 23ch;
+}
+
+.closing-service-reading {
+  --closing-ink: #482521;
+  --closing-burgundy: #542323;
+  --closing-paper: #f7eee3;
+  --closing-rule: #dec6ae;
+  --closing-gold: #eabf92;
+  display: grid;
+  grid-template-columns: minmax(10rem, 12rem) minmax(0, 1fr);
+  gap: clamp(1.4rem, 4vw, 4rem);
+  align-items: start;
+  padding-block: clamp(1rem, 2.75vw, 2.5rem) clamp(2.75rem, 6vw, 5rem);
+  border-top: 1px solid var(--closing-rule);
+}
+
+main .closing-service-menu {
+  padding: .9rem;
+  border: 1px solid var(--closing-rule);
+  border-inline-start: 4px solid var(--closing-burgundy);
+  border-radius: .35rem;
+  background: var(--closing-paper);
+  color: var(--closing-ink);
+}
+
+.closing-service-menu > p {
+  margin: 0 0 .35rem;
+  font-size: .95rem;
+  font-weight: 800;
+}
+
+.closing-service-menu ul {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.closing-service-menu a {
+  display: block;
+  padding: .3rem .35rem;
+  color: inherit;
+  font-weight: 650;
+  line-height: 1.45;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.closing-service-menu a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.closing-service-content {
+  display: grid;
+  min-width: 0;
+  gap: clamp(1.5rem, 4vw, 3.45rem);
+}
+
+main .closing-service-section,
+main .closing-service-content > #review-packet {
+  min-width: 0;
+  margin: 0;
+  scroll-margin-top: 3.5rem;
+}
+
+.closing-service-content .closing-example-content {
+  scroll-margin-top: 3.5rem;
+}
+
+main .closing-service-section {
+  padding: clamp(1.2rem, 4vw, 3.25rem);
+  border: 1px solid var(--closing-rule);
+  border-radius: .35rem;
+  background: var(--closing-paper);
+  color: var(--closing-ink);
+}
+
+.closing-service-content > [data-closing-stage="workflow"] {
+  background: #fffdfa;
+}
+
+main .closing-service-section > h2,
+main .closing-example-content > h2 {
+  margin: 0 0 .85rem;
+  font-size: clamp(1.75rem, 3.25vw, 3.35rem);
+  line-height: 1.08;
+  text-wrap: balance;
+}
+
+.closing-service-section > p,
+.closing-example-content > p {
+  max-width: 66ch;
+}
+
+.closing-scope-detail,
+.closing-scenario-notes {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid currentColor;
+}
+
+.closing-scope-detail .nx-scope-grid,
+.closing-workflow-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2.1rem);
+}
+
+.closing-workflow-columns ol,
+.closing-service-section > ol {
+  padding-inline-start: 1.4rem;
+}
+
+.closing-workflow-columns li,
+.closing-service-section > ol li {
+  margin-block: .5rem;
+}
+
+main .closing-service-content > :is([data-closing-stage="example"], [data-closing-stage="contact"]) {
+  border-color: var(--closing-burgundy);
+  background: var(--closing-burgundy);
+  color: #fffdfa;
+}
+
+.closing-service-content > :is([data-closing-stage="example"], [data-closing-stage="contact"]) :is(h2, h3, p) {
+  color: inherit;
+}
+
+.closing-service-content > [data-closing-stage="contact"] .nx-button {
+  border-color: var(--closing-gold);
+  background: var(--closing-gold);
+  color: var(--closing-ink);
+}
+
+.closing-service-content > [data-closing-stage="faq"] {
+  width: min(100%, 48rem);
+  margin-inline: auto;
+  background: #fffdfa;
+}
+
+.closing-service-content > [data-closing-stage="faq"] > h2 {
+  text-align: center;
+}
+
+.closing-service-content > [data-closing-stage="faq"] details {
+  padding-block: .75rem;
+  border-top: 1px solid var(--closing-rule);
+}
+
+.closing-service-content details summary {
+  cursor: pointer;
+}
+
+@media (min-width: 961px) and (min-height: 450px) {
+  main .closing-service-menu {
+    position: sticky;
+    top: 7rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .closing-service-reading {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .closing-service-menu ul {
+    flex-flow: row wrap;
+    gap: .1rem .65rem;
+  }
+}
+
+@media (max-width: 760px) {
+  main .closing-service-intro .service-layout-title h1 {
+    font-size: clamp(1.55rem, 6.6vw, 2.85rem) !important;
+  }
+
+  .closing-scope-detail .nx-scope-grid,
+  .closing-workflow-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .closing-service-content .nx-related > div:last-child {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

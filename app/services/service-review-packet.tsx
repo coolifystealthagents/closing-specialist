@@ -16,7 +16,7 @@ export function ServiceReviewPacket({ slug, className }: { slug: string; classNa
   if (!review) return null;
 
   return (
-    <section id="review-packet" className={className} aria-labelledby="review-packet-title">
+    <section id="review-packet" data-closing-stage="checklist" className={className} aria-labelledby="review-packet-title">
       <div className="closing-review-packet">
         <header className="closing-review-setup">
           <p className="closing-review-label">First assignment</p>
