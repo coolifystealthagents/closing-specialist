@@ -378,11 +378,16 @@ main :is(.nx-detail-hero, .confirmed-hero):has(> [data-service-masthead]).confir
   text-wrap: balance;
 }
 
-.closing-review-setup > p:last-child,
+.closing-review-setup h2 ~ p,
 .closing-review-reviewer p {
   max-width: 65ch;
   margin: 0;
   line-height: 1.65;
+}
+
+.closing-review-setup h2 ~ p + p,
+.closing-review-reviewer p + p {
+  margin-block-start: .9rem;
 }
 
 .closing-review-grid {

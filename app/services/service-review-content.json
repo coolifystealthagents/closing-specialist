@@ -11,7 +11,13 @@
     ],
     "review": "Compare the draft to the last verified milestone and the approved recipient list. If a signing or document date is still pending, keep that status clear in the message. Record what was actually sent so the next coordinator can trace the wording and avoid conflicting updates.",
     "question": "Who approves wording about a delayed closing?",
-    "answer": "The designated closing owner approves the wording and any revised expectation. The coordinator prepares the update with the supporting status and records the approved communication."
+    "answer": "The designated closing owner approves the wording and any revised expectation. The coordinator prepares the update with the supporting status and records the approved communication.",
+    "scenario": "Suppose the signing time moves after an earlier update went out, and the lender has a separate open question about the packet. Draft an appointment update for the approved scheduling recipients and keep the lender’s document question in the internal queue. Put the new time zone and the confirmation source in the scheduling record so a reviewer can check them against the earlier message.",
+    "deliverable": "The handoff should include the approved wording, the message it superseded, and any replies that still need attention. A reviewer should be able to answer where the change came from and who will follow up without opening an entire email thread.",
+    "followUp": {
+      "question": "How do you handle a correction to an update that was already sent?",
+      "answer": "Prepare a correction for the original approval owner, identify the message it replaces, and record who has received or acknowledged the revision through the approved channel."
+    }
   },
   "closing-checklist-support": {
     "title": "Build a checklist around the actual file",
@@ -25,7 +31,13 @@
     ],
     "review": "Select a completed item and trace it to the supporting file. Confirm that any unresolved requirement still has a named owner and is easy to distinguish from completed work. The closing owner should be able to review exceptions without interpreting abbreviated status notes.",
     "question": "Can the coordinator remove a requirement from the checklist?",
-    "answer": "The closing owner decides whether the requirement applies. The coordinator can flag the item for review and record the approved change with its source."
+    "answer": "The closing owner decides whether the requirement applies. The coordinator can flag the item for review and record the approved change with its source.",
+    "scenario": "A team might receive a signed acknowledgment while a separate approval is still missing from the same checklist item. Record the acknowledgment as received and leave the approval open under the reviewer who can confirm it. This keeps an apparently complete row from concealing a dependency elsewhere in the file.",
+    "deliverable": "The reviewer receives a checklist tied to source files plus a short list of items awaiting decisions. Each open item carries a next action and a review date, making it possible to resume the queue without asking the prior coordinator for an explanation.",
+    "followUp": {
+      "question": "Can one checklist item have several pieces of evidence?",
+      "answer": "Yes. Index each required item separately within the row, or split the row into subtasks if your closing owner prefers. Keep the parent item open until the owner’s completion criteria are met."
+    }
   },
   "document-coordination": {
     "title": "Make the packet versions and sources easy to trace",
@@ -39,7 +51,13 @@
     ],
     "review": "Compare the packet index against the actual files and open selected links from the approved workspace. Check that draft and superseded versions are identifiable. Record any discrepancies that an authorized reviewer needs to resolve before the file uses a replacement document.",
     "question": "What happens if two parties send different versions?",
-    "answer": "Keep both versions and their receipt details visible in the index. Route the conflict to the designated document owner who can confirm which version belongs in the packet."
+    "answer": "Keep both versions and their receipt details visible in the index. Route the conflict to the designated document owner who can confirm which version belongs in the packet.",
+    "scenario": "If a packet arrives as a combined file and one attachment also arrives as a separate revision, index both sources and show which page or attachment the revision relates to. Preserve the original packet reference, flag the overlap, and ask the document owner which copy should appear in the working set.",
+    "deliverable": "Give the reviewer the packet index, source links, and a short list of version decisions. Keep approval notes beside the specific document version so the next coordinator can tell whether a later upload needs fresh review.",
+    "followUp": {
+      "question": "Can the index show that a file is received but still waiting for review?",
+      "answer": "Yes. Separate receipt, review, and approval in the index. That lets the next coordinator confirm what is available while identifying which copies still need an owner’s decision."
+    }
   },
   "date-milestone-tracking": {
     "title": "Tie each milestone to the source that established it",
@@ -53,7 +71,13 @@
     ],
     "review": "Ask the reviewer to trace the recorded date to the approved source and check whether newer correspondence affects it. Make the tracker clear about which dates are firm and which depend on an owner decision. Confirm that recently changed milestones appear in the next handoff.",
     "question": "Who decides whether a deadline has changed?",
-    "answer": "The authorized transaction owner determines that using the applicable documents. The tracker can preserve the old and proposed dates until the owner confirms an update."
+    "answer": "The authorized transaction owner determines that using the applicable documents. The tracker can preserve the old and proposed dates until the owner confirms an update.",
+    "scenario": "Consider a signing date entered on a shared calendar while a written confirmation still shows the previous date. Log the two dated sources together, keep downstream reminders tied to the last approved milestone, and flag any dependent tasks the owner should revisit once they confirm the change.",
+    "deliverable": "Provide a dated change record and a list of affected reminders or dependencies. The closing owner should be able to see the prior date, the newly proposed date, and which systems or participants need an approved update.",
+    "followUp": {
+      "question": "What if we know the sequence but have no confirmed date?",
+      "answer": "Record the predecessor task and the confirmation owner. Leave the calendar date tentative or blank according to your team’s policy, and schedule a check tied to the dependency."
+    }
   },
   "closing-file-preparation": {
     "title": "Assemble one review-ready file with visible gaps",
@@ -67,7 +91,13 @@
     ],
     "review": "Open a representative group of linked documents and check that the labels, parties, and versions match the index. Keep draft items separate from the packet selected for review. Record any documents the owner must approve or request again before the file moves forward.",
     "question": "Does an organized file mean it is ready to close?",
-    "answer": "File organization supports the closing owner’s review. The file should show what was prepared, what remains unresolved, and who determines readiness."
+    "answer": "File organization supports the closing owner’s review. The file should show what was prepared, what remains unresolved, and who determines readiness.",
+    "scenario": "If a file contains several draft cover sheets and one approved packet index, begin with the approved index and map the records to it. Flag a missing acknowledgment or a file that opens under the wrong transaction before sending the review bundle to the closing owner.",
+    "deliverable": "The deliverable can include a linked index, a dated packet version, and a short readiness note grouped by missing, conflicting, or awaiting review. This helps the owner review blockers without hunting through the entire folder.",
+    "followUp": {
+      "question": "Can preparation start while we are still waiting for documents?",
+      "answer": "Yes. The index can show expected records and their sources while preparation continues. Mark the provisional packet clearly and surface missing items when it goes to the closing owner for review."
+    }
   },
   "post-closing-records": {
     "title": "Distinguish final records from outstanding follow-up",
@@ -81,7 +111,13 @@
     ],
     "review": "Confirm that the final records can be retrieved from their indexed locations and that any remaining follow-up is assigned. Separate final copies from the working versions used during closing. Check outstanding entries against the owner’s latest information before the review ends.",
     "question": "How should an item still pending after closing be recorded?",
-    "answer": "Leave it visible alongside its last verified status, requested source, and follow-up owner. The authorized reviewer decides when the post-closing exception can be closed."
+    "answer": "Leave it visible alongside its last verified status, requested source, and follow-up owner. The authorized reviewer decides when the post-closing exception can be closed.",
+    "scenario": "A closed transaction may have a signed packet in the archive while the recorded copy is still due back. File the approved final set under the transaction reference and put the outstanding copy in a separate follow-up row. When it arrives, link it to the existing file so the final index tells a coherent story.",
+    "deliverable": "Hand over the current index, the archived location, and a short list of records still expected. Include who checks for each outstanding record and where its approval or receipt should be captured when it is filed.",
+    "followUp": {
+      "question": "What if a final record is corrected after archiving?",
+      "answer": "Link the replacement to the prior version and preserve the change history under the records owner’s policy. Record who approved the replacement and which index entries need to be updated."
+    }
   },
   "signing-appointment-coordination": {
     "title": "Book around confirmed participants and instructions",
@@ -95,7 +131,13 @@
     ],
     "review": "Compare the appointment record with the approved invitation or confirmation. Make sure proposed times, canceled holds, and the confirmed appointment cannot be confused. Route document or signer eligibility questions to the authorized professional rather than deciding them inside the scheduling queue.",
     "question": "What if a required signer cannot attend at the proposed time?",
-    "answer": "Log the conflict and present the available options to the signing owner. Send an updated confirmation only after the arrangement is approved."
+    "answer": "Log the conflict and present the available options to the signing owner. Send an updated confirmation only after the arrangement is approved.",
+    "scenario": "When a proposed appointment crosses time zones, put the local time and zone beside the location or approved meeting arrangement. Log each required participant’s response separately. If one signer is unavailable, surface that conflict with the proposed alternatives for the scheduling owner.",
+    "deliverable": "The handoff includes the approved appointment details and the confirmation trail. Keep any outstanding logistics visible, such as access instructions that have yet to be issued, and identify who will send them once the owner confirms the arrangement.",
+    "followUp": {
+      "question": "How do you handle a last-minute change after notices go out?",
+      "answer": "Log the timing change, confirm the revised details with the appointment owner, and track updated notifications to the approved participants so the team can see who confirmed the replacement time."
+    }
   },
   "closing-exception-follow-up": {
     "title": "Give each exception a status and a decision owner",
@@ -109,7 +151,13 @@
     ],
     "review": "Review the queue for items that have been forwarded but not accepted. Confirm whether a response answers the actual question before proposing a closed status. Escalate any item whose timing or ownership is uncertain to the designated closing owner.",
     "question": "What if the person assigned to an exception has not responded?",
-    "answer": "Keep the exception open and follow the agreed escalation path. Record the outreach and who owns the next review so the issue is not lost in correspondence."
+    "answer": "Keep the exception open and follow the agreed escalation path. Record the outreach and who owns the next review so the issue is not lost in correspondence.",
+    "scenario": "A missing receipt and a difference between two packet versions may surface at the same time. Create separate entries, attach each source, and send each item to the owner who can resolve it. Link the two rows if one decision affects the other so a reviewer sees that dependency.",
+    "deliverable": "Give the closing owner a short review queue with the last contact, the current blocker, and the next action. Keep the resolution note linked to its evidence so the team can see what changed when an exception is cleared.",
+    "followUp": {
+      "question": "What if an exception returns after it was marked resolved?",
+      "answer": "Reopen the original entry or link a new entry under your team’s practice. Record the new evidence and date alongside the earlier disposition so the owner can review what has changed."
+    }
   },
   "mortgage-post-closing-support": {
     "title": "Index the mortgage file and identify trailing items",
@@ -123,7 +171,13 @@
     ],
     "review": "Ask the post-closing reviewer to open selected documents from the index and check their version and status. Track corrections separately from the original accepted copy. Give a named owner and review date to any trailing item that could affect delivery or file completion.",
     "question": "Who decides when a mortgage file is ready for final delivery?",
-    "answer": "The authorized post-closing owner reviews completeness and resolves exceptions. The coordinator prepares the index, records confirmations, and identifies outstanding items."
+    "answer": "The authorized post-closing owner reviews completeness and resolves exceptions. The coordinator prepares the index, records confirmations, and identifies outstanding items.",
+    "scenario": "If the final mortgage file is indexed but still waiting for an official return from an outside source, identify which records are ready for review and which have a follow-up date. Keep the returned evidence tied to the loan reference so the reviewer can reconcile it with the closed file.",
+    "deliverable": "The handoff can include a file index, a trailing-items list, and delivery status where applicable. Show which entries have supporting receipts and which require an owner to decide whether follow-up or a revised package is needed.",
+    "followUp": {
+      "question": "How do you organize a document that arrives after the rest of the file is handed off?",
+      "answer": "Record the receipt, tie it to the loan and open item, and prepare the update for the designated owner. The owner’s instructions determine how it is incorporated into the delivered file."
+    }
   },
   "secure-document-storage": {
     "title": "Set the filing and retrieval rules before moving files",
@@ -137,7 +191,13 @@
     ],
     "review": "Choose a few records from the inventory and try to locate the approved copies. Check that the index references the right version and does not expose restricted material to an audience that has not been approved. Route access questions to the workspace owner.",
     "question": "Who can approve access to a restricted folder?",
-    "answer": "The designated records or system owner approves access. The coordinator can record and route the request and update the inventory after the owner confirms the change."
+    "answer": "The designated records or system owner approves access. The coordinator can record and route the request and update the inventory after the owner confirms the change.",
+    "scenario": "When a team moves a set of files into its approved repository, begin with a small sample that includes a duplicate filename and a restricted folder. Check which version the records owner designates as current and report any access conflict before putting a record in a different location.",
+    "deliverable": "The records owner gets a filing and retrieval log with the original reference, approved destination, and any exceptions. Include links using the team’s existing access controls and record any unresolved request alongside its reviewer.",
+    "followUp": {
+      "question": "Can a file index include links to records that only certain staff can open?",
+      "answer": "Yes, when your records owner approves that structure and the platform applies the team’s permissions. Index the record at the allowed level of detail and refer access requests to that owner."
+    }
   },
   "recorded-document-retrieval": {
     "title": "Record the exact request before retrieving a recorded copy",
@@ -151,7 +211,13 @@
     ],
     "review": "Compare the retrieved copy with the request using the approved identifiers. Check that recorder or index references are traceable from the log. Label any difference clearly and wait for the assigned owner to resolve it before representing that a particular record matches the request.",
     "question": "What if the source shows more than one plausible match?",
-    "answer": "Record each candidate with its identifying reference and explain what remains uncertain. The records owner chooses which copy to accept or requests more information."
+    "answer": "Record each candidate with its identifying reference and explain what remains uncertain. The records owner chooses which copy to accept or requests more information.",
+    "scenario": "If a source index has two entries under a similar name, compare the supplied jurisdiction, record type, and reference against the request. Capture the candidate references for the reviewer if a match remains unclear, including where each entry was found and when it was checked.",
+    "deliverable": "The retrieval handoff can include a link or approved copy, the source index reference, and the search result status. If a copy is unavailable or the entry needs more identifying detail, record the question and the person who can answer it.",
+    "followUp": {
+      "question": "What if the index lists a record but the copy cannot be obtained there?",
+      "answer": "Log the index reference and access result. Ask the request owner whether to use another approved source or hold the request until they provide further instructions."
+    }
   },
   "listing-transaction-coordinator": {
     "title": "Put listing preparation into one approved worklist",
@@ -165,7 +231,13 @@
     ],
     "review": "Check the checklist against the current packet and confirm that a received document has a readable file and dated reference. Separate preparation from publication approval. Put questions about listing content, disclosures, or commitments in the owner’s queue with the supporting record.",
     "question": "Who approves publication or distribution of a listing packet?",
-    "answer": "The listing owner or authorized reviewer confirms what may be distributed. The coordinator prepares the packet and records approval and delivery."
+    "answer": "The listing owner or authorized reviewer confirms what may be distributed. The coordinator prepares the packet and records approval and delivery.",
+    "scenario": "Imagine a listing packet with an old photograph approval and a newly supplied attachment. Put the attachment in the owner’s review queue with its version and source, and flag the earlier approval so it is clear which materials it covered. Keep distribution status visible on the worklist.",
+    "deliverable": "The listing owner receives a packet index, a record of pending sign-offs, and the next follow-up for each missing item. Any approved distribution instructions can be logged beside the matching version for traceability.",
+    "followUp": {
+      "question": "Can the listing worklist show different deadlines for review and distribution?",
+      "answer": "Yes. Track the internal review date and intended distribution date as separate milestones. Keep either date tentative when the listing owner has yet to confirm it."
+    }
   },
   "transaction-communication-coordination": {
     "title": "Make incoming requests and approved replies traceable",
@@ -179,7 +251,13 @@
     ],
     "review": "Review an ordinary update and a message that asked for a decision. The record should show when the request was routed, whether a recipient acknowledged it, and what response was approved. Keep unresolved expectations clearly marked across email, tracker, and handoff notes.",
     "question": "What if two parties describe the transaction status differently?",
-    "answer": "Record the dated sources and send the difference to the closing owner. Wait for an approved answer before issuing an update that depends on either version."
+    "answer": "Record the dated sources and send the difference to the closing owner. Wait for an approved answer before issuing an update that depends on either version.",
+    "scenario": "If a request arrives by phone and is followed by an email with a new detail, connect both contacts to the same issue. Include the original question, the most recent verified status, and who can approve the reply. That context helps avoid two people answering the same request independently.",
+    "deliverable": "The communication record should show the attached source, the reply status, and any acknowledgment or new question. Group items waiting for a reply separately from items waiting for an internal review decision.",
+    "followUp": {
+      "question": "How do you handle a reply that raises a second question?",
+      "answer": "Log the reply on the original thread and open a linked follow-up if the new question needs another owner. Preserve both the original resolution status and the new action."
+    }
   },
   "post-closing-investor-delivery": {
     "title": "Make the packet version clear to the delivery reviewer",
@@ -193,7 +271,13 @@
     ],
     "review": "Compare the packet file list to the applicable approved checklist and confirm the version the owner selected. Record delivery, receipt, and acceptance as separate events when the process distinguishes them. Put outstanding or corrected items in the reviewer’s queue rather than silently replacing delivered records.",
     "question": "How are corrections handled after a packet goes out?",
-    "answer": "Record the affected item, prior version, and approved replacement. The delivery owner decides how to notify the recipient and confirm which version they accepted."
+    "answer": "Record the affected item, prior version, and approved replacement. The delivery owner decides how to notify the recipient and confirm which version they accepted.",
+    "scenario": "When a delivery queue contains a previously reviewed packet and a new version of one attachment, compare the package index to the approved instructions. Flag the attachment and make the packet revision visible to the reviewer before they decide whether the package is ready to deliver.",
+    "deliverable": "A reviewer should receive the packet version, requirement index, dispatch evidence where available, and open acknowledgment or correction items. Each exception can point to the responsible owner and the last known delivery activity.",
+    "followUp": {
+      "question": "How do you track a package that was sent but has no acknowledgment yet?",
+      "answer": "Keep dispatch evidence and acknowledgment status in separate fields. Record the last check and route any follow-up or resubmission decision to the designated delivery owner."
+    }
   },
   "trailing-document-management": {
     "title": "Make expected documents and next checks visible",
@@ -207,7 +291,13 @@
     ],
     "review": "Check that each open item has a last verified status and a next action. A document reported as sent may still need a receipt or version check. Compare a few received entries with the repository and route mismatches to the post-closing owner.",
     "question": "Who determines whether a late document needs escalation?",
-    "answer": "Use the review rules set by the document owner. Record the missed expectation and dated follow-ups so the owner can decide how to proceed."
+    "answer": "Use the review rules set by the document owner. Record the missed expectation and dated follow-ups so the owner can decide how to proceed.",
+    "scenario": "A document might miss its expected date after the originating party gives a revised estimate. Keep both dates in the follow-up record with their sources. Note who last checked and whether the new estimate changes a dependency the reviewer needs to see.",
+    "deliverable": "Give the team a list of open requests sorted by next check, along with a receipt log tied to the transaction. A document received with an incomplete reference remains visible until the file owner confirms where it belongs.",
+    "followUp": {
+      "question": "What if a received document appears to belong to a different file?",
+      "answer": "Record the receipt and flag the mismatch. Ask the file owner to confirm the right transaction reference before the item is marked fulfilled or filed in the final location."
+    }
   },
   "real-estate-transaction-management-services": {
     "title": "Bring one active transaction into a reviewable worklist",
@@ -221,7 +311,13 @@
     ],
     "review": "Select several milestones and try to trace them to the source documents and recorded communications. Check that outstanding requirements have a clearly assigned person and due date where available. Do not carry a proposed change into confirmed status before the owner approves it.",
     "question": "Who can resolve a discrepancy between the tracker and the file?",
-    "answer": "The authorized transaction owner determines the correct status. The coordinator presents the conflicting records and documents the decision."
+    "answer": "The authorized transaction owner determines the correct status. The coordinator presents the conflicting records and documents the decision.",
+    "scenario": "For an active transaction with new instructions, update the worklist from the owner’s dated source and flag any older task that depends on the prior version. Keep completed tasks tied to their original evidence so the reviewer can see what happened before and after the change.",
+    "deliverable": "The worklist can show the next milestone, pending documents, approved communications, and open owner decisions. A short handoff groups those items by next action so the team can pick up the record without recreating the timeline.",
+    "followUp": {
+      "question": "Can the worklist follow the transaction between team members?",
+      "answer": "Yes. Use a consistent transaction reference, record the active instructions, and assign each open action. When the team changes roles, update the owner record and retain the earlier activity history."
+    }
   },
   "real-estate-transaction-management-phoenix": {
     "title": "Use the actual Phoenix file and its named parties",
@@ -235,7 +331,13 @@
     ],
     "review": "Compare the worklist with the actual file terms and current communications. Keep local assumptions separate from the dates and responsibilities confirmed for this transaction. If the tracker conflicts with a received document, preserve the source and route the question to the designated reviewer.",
     "question": "Can the coordinator determine which deadlines apply in Phoenix?",
-    "answer": "The authorized transaction owner confirms the deadlines for the file. The coordinator tracks the dates that owner has established and flags disagreements for review."
+    "answer": "The authorized transaction owner confirms the deadlines for the file. The coordinator tracks the dates that owner has established and flags disagreements for review.",
+    "scenario": "For an active Phoenix transaction with a revised appointment, use the date and location supplied by the team and confirm which parties have acknowledged the change. Link the update to the transaction’s existing worklist and flag any document or earlier message the owner may need to revisit.",
+    "deliverable": "The handoff can include a Phoenix transaction worklist with source dates, open requests, and the next check for each party. Where your organization uses separate internal and external views, route any external update using the owner’s approved recipient list.",
+    "followUp": {
+      "question": "Can this work with an existing Phoenix team’s checklist and tracker?",
+      "answer": "Yes. Start with the team’s approved fields and a representative file. Confirm which place is authoritative for the milestone date, where supporting records belong, and who reviews exceptions."
+    }
   },
   "buyer-s-agent-transaction-coordinator-phoenix": {
     "title": "Build the buyer-side handoff from the agreed milestones",
@@ -249,7 +351,13 @@
     ],
     "review": "Review the active items against the transaction file. Check that buyer questions, confirmation from the other side, and broker or agent review are documented as distinct statuses. Keep the next action and the person responsible visible on the buyer-side brief.",
     "question": "Who answers a buyer’s question about terms or a change to the agreement?",
-    "answer": "The buyer’s agent or another authorized professional handles the question. The coordinator can record the request, collect the context, and route it for an approved reply."
+    "answer": "The buyer’s agent or another authorized professional handles the question. The coordinator can record the request, collect the context, and route it for an approved reply.",
+    "scenario": "If a Phoenix buyer-side file shows a tentative appointment and the buyer asks whether the timing is final, check the approved milestone source. Prepare the logistical update for the agent’s review and track any separate contract question directly with the agent assigned to answer it.",
+    "deliverable": "The buyer’s agent can receive a compact list of pending buyer responses, appointment confirmations, and documents awaiting review. Link each follow-up to its source and make clear which communication is still a draft.",
+    "followUp": {
+      "question": "Can one entry track a buyer’s acknowledgment and a separate question for the agent?",
+      "answer": "Yes. Record the acknowledgment beside the applicable milestone and add a linked action for the question so the agent can close each item independently."
+    }
   },
   "escrow-coordination-support": {
     "title": "Separate escrow status from decisions to proceed",
@@ -263,7 +371,13 @@
     ],
     "review": "Compare selected tracker entries with the original escrow communications. If one party reports an item complete but the approved source is still pending, keep both facts visible for review. Confirm that the owner can identify who should take the next administrative action.",
     "question": "Can a status update authorize release or closing activity?",
-    "answer": "The authorized escrow or settlement owner makes that decision. The coordination record shows what was received, what remains open, and who reviews it."
+    "answer": "The authorized escrow or settlement owner makes that decision. The coordination record shows what was received, what remains open, and who reviews it.",
+    "scenario": "Suppose an escrow file shows that a document arrived, while the owner has yet to review the condition associated with it. Record the dated receipt and leave the condition pending the assigned review. Flag other work that depends on the decision so the team can plan its next check.",
+    "deliverable": "The escrow owner receives a status record with supporting references, outstanding conditions, and an assigned follow-up for each open item. The record distinguishes receipt, review, and any later instruction issued by the owner.",
+    "followUp": {
+      "question": "How is a status update handled when instructions are still pending?",
+      "answer": "Report the verified activity and label the next action as awaiting instruction. Record who was asked to confirm it and when your team should check back."
+    }
   },
   "loan-document-coordination": {
     "title": "Track the requested loan records against the approved list",
@@ -277,7 +391,13 @@
     ],
     "review": "Check submitted versions against the approved worklist and identify the dated source for any replacement. Flag an item when it is incomplete or outside the approved request. Keep the reviewer’s decision separate from the administrative receipt or follow-up status.",
     "question": "Who determines that a document satisfies a lending requirement?",
-    "answer": "The authorized lending or closing reviewer decides. The coordinator organizes records and routes any observed gaps for that review."
+    "answer": "The authorized lending or closing reviewer decides. The coordinator organizes records and routes any observed gaps for that review.",
+    "scenario": "When a borrower file contains a responsive attachment and a supporting record with an older date, track both against the request. Note what was received, its date and source, and the question for the lending owner. Keep the item open while that reviewer confirms the appropriate version.",
+    "deliverable": "The review packet can include a request-to-document index, receipt history, and a list of missing or conflicting details. Use the lender’s approved workspace and identify which version each reviewer is checking.",
+    "followUp": {
+      "question": "What if the lender updates its document request after files arrive?",
+      "answer": "Keep the earlier request and receipt history. Update the active request with the dated instruction and show which existing records the lending owner should reassess."
+    }
   },
   "eclose-document-delivery": {
     "title": "Make electronic delivery and acknowledgment distinct",
@@ -291,7 +411,13 @@
     ],
     "review": "Compare the delivery record with the file owner’s approved packet and the confirmation available from the platform. Keep sent, viewed, and acknowledged statuses separate where the system distinguishes them. Send access problems or unanswered acknowledgments through the approved support route.",
     "question": "What if the recipient cannot open the file?",
-    "answer": "Record the issue and route it to the platform or closing owner. Use only approved alternatives and confirm which version was delivered."
+    "answer": "Record the issue and route it to the platform or closing owner. Use only approved alternatives and confirm which version was delivered.",
+    "scenario": "If an electronic delivery log shows a packet was sent and one recipient has not acknowledged it, capture the version and the platform reference. Check for a delivery notice or access problem through the approved channel and present that result to the delivery owner for any resend decision.",
+    "deliverable": "The handoff should make it easy to locate the sent version, send time, recipient status, and any request for help. Keep a superseded link or version traceable in the internal record if the owner issues a replacement.",
+    "followUp": {
+      "question": "What if a revised packet replaces an earlier electronic package?",
+      "answer": "Record the relationship between versions and identify the active package in the delivery log. Follow the owner’s approved instructions for replacement delivery and track acknowledgment against the new version."
+    }
   },
   "cd-fee-reconciliation": {
     "title": "Prepare a versioned comparison for the authorized reviewer",
@@ -305,7 +431,13 @@
     ],
     "review": "Trace sample differences to the two versions and their supporting records. Check that the direction of the change is clear and that unresolved entries do not disappear from the worklist. The reviewer decides whether an adjustment is needed and who may make it.",
     "question": "Who decides whether a fee is correct or needs to change?",
-    "answer": "The authorized closing or lending reviewer makes that determination. The worksheet records the observed difference and the source records for review."
+    "answer": "The authorized closing or lending reviewer makes that determination. The worksheet records the observed difference and the source records for review.",
+    "scenario": "A disclosure may list a fee under one description while the supporting invoice uses a different label. Put both source references and the displayed values in the comparison, and flag the uncertain match for the authorized reviewer. Preserve the version of each document so the reviewer can reproduce the comparison.",
+    "deliverable": "The reviewer receives a line-level comparison, a list of unmatched items, and any existing disposition history. Record the reviewer’s instruction beside the relevant row and keep prior comparisons available for context.",
+    "followUp": {
+      "question": "What if a new invoice arrives after the comparison is drafted?",
+      "answer": "Add the invoice with its date and reference, identify the rows it may affect, and route the revised comparison to the reviewer. Record which disclosure version is under review."
+    }
   },
   "trid-compliant-cd-support": {
     "title": "Collect dated disclosure evidence for formal review",
@@ -319,7 +451,13 @@
     ],
     "review": "Compare the event log with the supporting records and preserve the source of each date. Keep any timing interpretation or issue requiring compliance judgment with the authorized reviewer. Record where an event lacks evidence and identify who will resolve it.",
     "question": "Does the evidence checklist establish that a disclosure meets applicable requirements?",
-    "answer": "An authorized reviewer determines that. The checklist records the events, versions, and available evidence to support their review."
+    "answer": "An authorized reviewer determines that. The checklist records the events, versions, and available evidence to support their review.",
+    "scenario": "If the case file contains a revised disclosure and more than one delivery timestamp, assemble the chronology from the available source records. Mark which timestamp matches each disclosure version and flag unclear links. The designated reviewer can then evaluate the timing question using the file evidence.",
+    "deliverable": "The handoff should include a versioned evidence index and a dated timeline with open questions. Use the reviewer’s criteria to label entries and keep any missing acknowledgment visible until the reviewer issues a disposition.",
+    "followUp": {
+      "question": "Can the timeline distinguish an initial disclosure from a later version?",
+      "answer": "Yes. Tie each event to the corresponding file version and source reference. Escalate any ambiguous timestamp or version match for review."
+    }
   },
   "title-company-closing-support-services": {
     "title": "Review readiness against the title team’s own checklist",
@@ -333,7 +471,13 @@
     ],
     "review": "Check the readiness list for items associated with the wrong version or marked complete before confirmation. Record who can address each exception and the next review point. The title professional should be able to distinguish an assembled file from a file they have authorized to proceed.",
     "question": "Who confirms title-related requirements or exceptions?",
-    "answer": "The authorized title or closing professional confirms them. Administrative support records the evidence and routes each open question to the assigned reviewer."
+    "answer": "The authorized title or closing professional confirms them. Administrative support records the evidence and routes each open question to the assigned reviewer.",
+    "scenario": "A title team may have a packet ready for internal review while one requested confirmation is still outstanding. Put the confirmation in a separate queue, record who was asked, and show which checklist item it affects. Keep the status tied to the title team’s approved instructions.",
+    "deliverable": "The administrative handoff can include a title-file index, a requested-item tracker, and a summary of open questions for the assigned reviewers. Capture their instructions in the record so the team can trace the status later.",
+    "followUp": {
+      "question": "Can the team use separate worklists for several active title files?",
+      "answer": "Yes. Use the title team’s file reference on each worklist and keep supporting documents linked to the correct file. A shared view can surface open owner decisions while retaining those file boundaries."
+    }
   },
   "transaction-file-audit-for-compliance": {
     "title": "Make an audit worklist traceable to approved criteria",
@@ -347,7 +491,13 @@
     ],
     "review": "Review selected observations against the approved checklist and underlying files. Confirm that exceptions remain visible until an authorized disposition is recorded. Show which items have evidence and which require follow-up so the reviewer can make an informed decision.",
     "question": "Does a completed worklist replace a compliance review?",
-    "answer": "The designated compliance owner performs the review and determines the outcome. The worklist organizes the supporting evidence and records approved dispositions."
+    "answer": "The designated compliance owner performs the review and determines the outcome. The worklist organizes the supporting evidence and records approved dispositions.",
+    "scenario": "For a sample review, a checklist may expect both a source record and a dated acknowledgment. Compare the file to the approved criteria, record the evidence located for each criterion, and flag gaps with the source location searched. The compliance reviewer can decide how to classify the observation.",
+    "deliverable": "The audit handoff can include a criterion-to-evidence table, an exception list, and a record of reviewer dispositions. Preserve the criteria version so later reviewers can tell which instructions governed the sample.",
+    "followUp": {
+      "question": "How do you track an item with no evidence in the approved file location?",
+      "answer": "Record the criterion, the locations reviewed, and the missing evidence. Assign the row to the reviewer for further direction and retain any subsequently supplied source with the original observation."
+    }
   },
   "transaction-coordination-for-closing-attorneys": {
     "title": "Route administrative questions with the original file context",
@@ -361,7 +511,13 @@
     ],
     "review": "Check the timeline against the original source records and confirm that unresolved questions have a named recipient. Keep instructions from counsel identifiable separately from a coordinator’s status notes. Do not send a substantive response before the appropriate owner approves it.",
     "question": "Who answers a question about the terms of the transaction?",
-    "answer": "Counsel or another authorized professional answers substantive questions. The coordinator captures the context, preserves the source, and routes the request."
+    "answer": "Counsel or another authorized professional answers substantive questions. The coordinator captures the context, preserves the source, and routes the request.",
+    "scenario": "A closing matter might have an updated attachment and a question about a transaction term in the same message. Index the attachment to the matter, record its receipt and version, and prepare a separate note for the attorney with the original question and source. That gives the attorney the context to act.",
+    "deliverable": "The attorney or designated staff member receives an administrative status list and the flagged questions tied to the matter reference. Preserve the original evidence in the firm’s chosen workspace and follow its instructions for any approved communication.",
+    "followUp": {
+      "question": "Can a matter tracker show which requests await attorney instructions?",
+      "answer": "Yes. Record the question, the source, and the assigned attorney or staff reviewer. Keep draft responses and approved replies distinguishable from items still awaiting instructions."
+    }
   },
   "post-closing-audit-and-reconciliation": {
     "title": "Tie the audit packet to the final file versions",
@@ -375,7 +531,13 @@
     ],
     "review": "Review a few reconciled entries against the original documents and confirm the sign-off reference is visible. Distinguish an observed difference from a correction accepted by the owner. Keep remaining items open with a dated status and a clear next action.",
     "question": "What happens when one item cannot be reconciled during the review?",
-    "answer": "Record the difference, its source, and the owner who can investigate it. Leave the item open until an authorized reviewer records a disposition."
+    "answer": "Record the difference, its source, and the owner who can investigate it. Leave the item open until an authorized reviewer records a disposition.",
+    "scenario": "A closed file may contain a final index that points to an earlier attachment version. During reconciliation, log the index entry, identify the copies found in the approved folder, and present the discrepancy with their source dates. The file owner confirms which record should be referenced in the closing set.",
+    "deliverable": "The handoff can include a reconciliation list with findings, supporting links, and reviewer dispositions. Carry unresolved entries into the next review with a named owner and keep earlier decisions accessible alongside the latest status.",
+    "followUp": {
+      "question": "How do you make a correction traceable across review rounds?",
+      "answer": "Record the initial observation and link any replacement record to it. Add the reviewer’s disposition and date so the team can reconstruct which evidence supported the change."
+    }
   },
   "notary-appointment-scheduling": {
     "title": "Confirm the logistics the appointment owner approved",
@@ -389,7 +551,13 @@
     ],
     "review": "Compare the notary’s confirmation with the latest appointment record and check that participants have the current instructions. Keep a tentative hold distinct from a booked appointment. If a scheduling conflict remains, identify the owner who can approve an alternate arrangement.",
     "question": "Who answers questions about what the signer must bring?",
-    "answer": "Use the approved instructions or refer the question to the notary or authorized closing professional. The coordinator confirms logistics and records any outstanding question."
+    "answer": "Use the approved instructions or refer the question to the notary or authorized closing professional. The coordinator confirms logistics and records any outstanding question.",
+    "scenario": "If a signer can attend only during a different window, record the requested change and compare it with the authorized notary’s availability. Confirm the proposed place and local time through the appointment owner. Route any question about signing requirements to the party the owner has designated.",
+    "deliverable": "The scheduling record should show the appointment reference, confirmed logistics, the participant response history, and any pending instruction. If a time is replaced, identify the current appointment clearly so earlier messages remain traceable.",
+    "followUp": {
+      "question": "What if the location changes after a notary accepts?",
+      "answer": "Confirm the new location with the scheduling owner, log the approved change, and track acknowledgment from the approved participants. Keep the original booking reference for the record."
+    }
   },
   "assignment-and-trustee-substitution-services": {
     "title": "Track recording versions and open questions for review",
@@ -403,7 +571,13 @@
     ],
     "review": "Match a returned or recorded item to the original submission and its version. Note any new reference, instruction, or missing information in the tracker. Keep document revisions and legal decisions with the designated owner rather than using the status log to infer a correction.",
     "question": "Can the coordinator determine which version should be submitted?",
-    "answer": "The authorized owner approves the version and instructions. The coordinator tracks the approved document and reports any recorded status or returned issue."
+    "answer": "The authorized owner approves the version and instructions. The coordinator tracks the approved document and reports any recorded status or returned issue.",
+    "scenario": "If an assignment or substitution file has a submission receipt and a later returned record, link those events to the exact document versions. Where the returned reference differs from the submission log, raise the discrepancy with the authorized owner before marking the tracking row complete.",
+    "deliverable": "The administrative packet can include a version index, the submission and return references, and a list of unresolved discrepancies for owner review. Record the owner’s instructions on any resubmission or record replacement against the corresponding version.",
+    "followUp": {
+      "question": "How are multiple instruments tracked in a single file?",
+      "answer": "Give each instrument its own version, submission reference, and status, then link them to the same transaction. The assigned reviewer can see which item a returned record or question concerns."
+    }
   },
   "property-deed-recording-services": {
     "title": "Reconcile the deed submission with its recording evidence",
@@ -417,7 +591,13 @@
     ],
     "review": "Compare the status in the tracker with the source receipt or recording confirmation. Keep submitted and recorded statuses distinct and verify that any returned item points to the correct version. Route discrepancies or questions about recording requirements to the assigned closing professional.",
     "question": "What if the office returns the document instead of recording it?",
-    "answer": "Record the return notice and link it to the submitted copy. The authorized owner reviews the notice and decides whether a corrected submission is appropriate."
+    "answer": "Record the return notice and link it to the submitted copy. The authorized owner reviews the notice and decides whether a corrected submission is appropriate.",
+    "scenario": "A deed might have one receipt for submission and a later official recording reference. Keep the receipt and recording evidence in separate fields, and compare the identifying details with the approved deed. If an entry is uncertain, provide the source records to the owner for review.",
+    "deliverable": "The handoff includes the deed version, submission trail, returned evidence, and any open issue tied to the file. Status stays visible while the authorized owner confirms a return, correction, or next action.",
+    "followUp": {
+      "question": "Can a submission be tracked before official recording evidence is available?",
+      "answer": "Yes. Record the receipt, date, and reference under the submitted status and assign the next check. Capture the official evidence separately when it is available and approved for the file."
+    }
   },
   "reo-bank-owned-escrow": {
     "title": "Track the lender’s file requirements as issued",
@@ -431,7 +611,13 @@
     ],
     "review": "Check the tracker against the current instruction set and mark any item whose status depends on another party. Keep revised requirements traceable to a dated source. Identify what the assigned owner must approve before a file milestone is marked complete.",
     "question": "What if the lender’s instruction changes after preparation begins?",
-    "answer": "Preserve the old and revised references and show which items are affected. The authorized file owner confirms the update and directs the next step."
+    "answer": "Preserve the old and revised references and show which items are affected. The authorized file owner confirms the update and directs the next step.",
+    "scenario": "For a bank-owned file, a new lender instruction may affect one requested item while the rest of the packet is still usable. Record the instruction date and version, identify the affected row, and ask the appropriate escrow owner how to handle items being prepared under the earlier instructions.",
+    "deliverable": "The owner receives a lender-instruction index, a view of outstanding requirements, and an open decisions list. Keeping the instruction version with each request helps distinguish current actions from earlier work on the same property.",
+    "followUp": {
+      "question": "How do you track a response that addresses only part of a lender request?",
+      "answer": "Record the response against the relevant requirement and identify the pieces it addresses. Keep the outstanding part in the queue with a next check and assigned owner."
+    }
   },
   "hmda-audit-support": {
     "title": "Make the data review traceable to its approved sources",
@@ -445,7 +631,13 @@
     ],
     "review": "Choose several flagged values and compare them with the approved source mapping. Mark unclear cases and preserve the original evidence. The authorized reviewer interprets reporting requirements and approves any correction before the review tracker shows the item as resolved.",
     "question": "Who decides how an ambiguous reporting field should be handled?",
-    "answer": "The designated compliance reviewer makes the determination. The review file documents the source discrepancy and the approved disposition once available."
+    "answer": "The designated compliance reviewer makes the determination. The review file documents the source discrepancy and the approved disposition once available.",
+    "scenario": "If an approved source record and a review worksheet show different values, record what each source displays and tie both to the designated field reference. Log any ambiguity for the authorized reporting reviewer and preserve the source dates so the comparison can be repeated.",
+    "deliverable": "The reviewer receives a sampled field-to-source record and an exception list that can carry disposition history. Track changes only when the responsible reviewer has approved the action and record the evidence they referenced.",
+    "followUp": {
+      "question": "Can recurring mismatches be grouped for a reviewer?",
+      "answer": "Yes. Group them by the assigned field or evidence issue while retaining each affected file reference. The reporting reviewer determines how to classify the pattern and what action to take."
+    }
   },
   "tract-and-subdivision-escrow": {
     "title": "Keep unit-level status distinct from the project milestone",
@@ -459,7 +651,13 @@
     ],
     "review": "Check the project summary against a sample of unit records. Confirm that a unit reported as complete actually has the required confirmations for that unit. Keep any conflicting project and unit statuses visible for the escrow owner to resolve.",
     "question": "Can a project milestone be applied to every unit automatically?",
-    "answer": "Use the escrow owner’s approved mapping of shared and unit-level events. Flag a unit that needs separate confirmation before its status is updated."
+    "answer": "Use the escrow owner’s approved mapping of shared and unit-level events. Flag a unit that needs separate confirmation before its status is updated.",
+    "scenario": "Two units can share a project milestone while only one has received a required confirmation. Record the shared source once and link it to each affected unit, then maintain separate unit statuses for confirmations and holds. This gives the owner a way to review the project without losing file-level detail.",
+    "deliverable": "The handoff can include a unit worklist, a separate view of project dependencies, and a short queue of items awaiting owner direction. Each row should identify the unit and the source behind its current status.",
+    "followUp": {
+      "question": "What if a shared update applies to only part of the project?",
+      "answer": "Capture the approved scope of the update, list the affected units, and leave the other records as they stand. Ask the project owner to confirm any ambiguous applicability."
+    }
   },
   "relocation-escrow-services": {
     "title": "Keep relocation dates, approvals, and contact roles aligned",
@@ -473,7 +671,13 @@
     ],
     "review": "Compare the schedule with the latest approved communications from each party. Review dates that depend on another party and name the next owner. Keep program approvals separate from escrow status so a completed entry in one workstream does not imply completion in the other.",
     "question": "Who resolves conflicting dates from the relocation team and escrow?",
-    "answer": "Give both dated references to the designated transaction or program owner. Record the timing once the authorized parties have confirmed it."
+    "answer": "Give both dated references to the designated transaction or program owner. Record the timing once the authorized parties have confirmed it.",
+    "scenario": "A relocation contact might provide a revised move window while a closing appointment remains tentative. Enter the two dates separately with their sources, keep each status clear, and flag the dependency for the relocation and escrow owners to coordinate. Route any messages using the owner’s approved contact list.",
+    "deliverable": "Give the owner a milestone tracker with role-specific contacts, open approvals, and any appointment that depends on an unresolved response. Attach the latest verified instruction to each next action.",
+    "followUp": {
+      "question": "Can we track separate relocation and escrow milestones in the same worklist?",
+      "answer": "Yes. Label each milestone by its owner and source. Link dependent items where an approved change to one schedule may need review in the other."
+    }
   },
   "real-estate-closing-dispute-resolution-support-service": {
     "title": "Build a dated record of disputed items and evidence",
@@ -487,7 +691,13 @@
     ],
     "review": "Compare timeline entries to the original records and separate a party’s statement from a verified action. Identify missing evidence and open requests without drawing a conclusion. Keep the latest review date visible so the assigned owner can determine what happens next.",
     "question": "Can the coordinator propose a settlement or resolve the dispute?",
-    "answer": "The authorized owner or adviser handles resolution decisions. The coordinator maintains the evidence record and follows the approved communication and handoff process."
+    "answer": "The authorized owner or adviser handles resolution decisions. The coordinator maintains the evidence record and follows the approved communication and handoff process.",
+    "scenario": "If participants supply different timelines for a disputed event, organize each dated record in the permitted workspace and identify which party supplied it. Set the conflicting accounts side by side for the designated owner while maintaining the original evidence references and any open information request.",
+    "deliverable": "The administrative handoff can include a chronology, a source index, and questions waiting for the authorized decision maker. Keep later instructions tied to their date so a new coordinator can see which procedural step was approved.",
+    "followUp": {
+      "question": "What if a new record changes the sequence of events?",
+      "answer": "Add the record with its receipt details and supporting reference. Flag the chronology entry affected and submit the revised timeline to the designated owner for review."
+    }
   },
   "real-estate-database-creation": {
     "title": "Approve the field definitions before loading a file set",
@@ -501,6 +711,12 @@
     ],
     "review": "Check that a reviewer can reproduce selected database values from the approved sources. Flag duplicates, outdated records, and fields that remain incomplete. Keep data validation separate from decisions about whether an underlying transaction record may be changed.",
     "question": "How are source records handled when two values conflict?",
-    "answer": "Keep the competing values and their source dates available for review. The designated records owner confirms the value to use or leaves the field unresolved."
+    "answer": "Keep the competing values and their source dates available for review. The designated records owner confirms the value to use or leaves the field unresolved.",
+    "scenario": "For a sample import, two records might use different abbreviations for the same field while one identifier appears twice. Apply the approved field definitions to the sample, flag both potential duplicates with their sources, and keep them visible for the owner to review before the larger import.",
+    "deliverable": "The handoff can include a field dictionary, a sample validation report, and a log of duplicate or incomplete records. Record which values were accepted by the owner and how the team can trace them back to the original source.",
+    "followUp": {
+      "question": "How do you handle a required field that is blank in a source record?",
+      "answer": "Use the approved marker for a missing value and include the record in the validation queue. Capture the original source and send the value question to the data owner."
+    }
   }
 }
