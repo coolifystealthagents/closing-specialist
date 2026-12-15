@@ -1,7 +1,9 @@
 import { ClosingServiceIntro, ClosingServiceReading, ClosingServiceSection } from './services/closing-service-layout';
 import { ServiceReviewPacket, ServiceReviewQuestion } from './services/service-review-packet';
 import { OperatingNotes } from "./services/OperatingNotes";
-import { ConfirmedDirectory } from './services/confirmed-offerings';
+import { ConfirmedDirectory, confirmedOfferings, type Offering } from './services/confirmed-offerings';
+import ScopeExample from './services/ScopeExample';
+import Image from 'next/image';
 import { serviceEditorial } from './services/editorial';
 import './services/service-directory.css';
 import type {ReactNode} from 'react';
@@ -21,7 +23,8 @@ function Hero(){const title=<h1>{d.heading[0]}<br/><em>{d.heading[1]}</em></h1>;
  if(d.theme==='success')return <section className="nx-success-hero"><div className="nx-wrap"><div><p className="nx-label">Customer success, supported</p>{title}<p className="nx-lead">{d.intro}</p>{actions}</div><div className="nx-success-picture"><Photo name="home" priority alt="Customer success professionals having a thoughtful account conversation"/><div className="nx-picture-caption"><span>Keep the relationship human.</span><span aria-hidden="true">↗</span></div></div></div></section>;
  return <section className="nx-education-hero nx-wrap"><div className="nx-education-top"><div><p className="nx-label">For the people who make learning happen</p>{title}</div><div><p className="nx-lead">{d.intro}</p>{actions}</div></div><div className="nx-education-photos"><Photo name="home" priority alt="Educators collaborating in a welcoming learning environment"/><div className="nx-education-note"><p>Thoughtful support.<br/>Every school day.</p><span>Programs, people, and the details that connect them.</span></div></div></section>;
 }
-function ServiceCard({s}:{s:Service}){return <article className="nx-service-card"><a href={'/services/'+s.slug} className="nx-card-image" aria-label={s.title}><img src={s.image} alt={s.alt} width="1100" height="735" loading="lazy" style={{objectPosition:s.position}}/></a><div className="nx-card-copy"><h3><a href={'/services/'+s.slug}>{s.title}</a></h3><p>{s.description}</p><a className="nx-text-link" href={'/services/'+s.slug}>Explore this service <span aria-hidden="true">↗</span></a></div></article>}
+type ServiceCardData = Pick<Service, "slug" | "title" | "description" | "image" | "alt"> & Partial<Pick<Service, "position">>;
+function ServiceCard({s}:{s:ServiceCardData}){return <article className="nx-service-card"><a href={'/services/'+s.slug} className="nx-card-image" aria-label={s.title}><img src={s.image} alt={s.alt} width="1100" height="735" loading="lazy" style={{objectPosition:s.position}}/></a><div className="nx-card-copy"><h3><a href={'/services/'+s.slug}>{s.title}</a></h3><p>{s.description}</p><a className="nx-text-link" href={'/services/'+s.slug}>Explore this service <span aria-hidden="true">↗</span></a></div></article>}
 function Catalog({all=false}:{all?:boolean}){return <section className={'nx-wrap nx-catalog'+(all?' nx-directory':'')} id="services-directory"><div className="nx-section-heading"><div><p className="nx-label">{all?'Find your starting point':'Where we can help'}</p><h2>{all?({growth:'Build a better opportunity workflow.',closing:'Choose the support your files need.',success:'The right help, at the right moment.',education:'A little more support. A lot more focus.'}[d.theme]):d.serviceHeading}</h2></div><p>{all?'Explore the responsibilities, preparation, and review process behind each role. Begin with a focused queue and connect related work as your team settles into a rhythm.':d.intro}</p></div><div className="nx-service-grid">{d.services.slice(0,all?8:4).map(s=><ServiceCard key={s.slug} s={s}/>)}</div>{!all&&<div className="nx-catalog-more"><Action href="/services" quiet>Explore all eight services</Action></div>}</section>}
 function Story(){return <section className="nx-story"><div className="nx-wrap"><div className="nx-story-heading"><p className="nx-label">A more considered working day</p><h2>{d.storyHeading}</h2><p className="nx-reveal-copy">{d.story}</p></div><div className="nx-principles">{d.words.map((w,i)=><article key={w}><span className="nx-symbol" aria-hidden="true">{['↗','↔','✳'][i]}</span><h3>{w}</h3><p>{[d.services[0].description,d.services[2].description,d.services[4].description][i]}</p><a href={'/services/'+d.services[i*2].slug}>See how it works ↗</a></article>)}</div></div></section>}
 function Handoff(){return <section className="nx-wrap nx-handoff"><div><p className="nx-label">A useful first brief</p><h2>{d.theme==='education'?'Built around your program.':d.theme==='closing'?'Your process, carefully supported.':d.theme==='success'?'Support that fits your customer team.':'A role shaped around real work.'}</h2><p>Start with the work you already know. We help define a role around your tools, working hours, and review process, so the first handoff has a clear purpose.</p><Action/></div><div className="nx-handoff-rows"><details open><summary>Bring a real example</summary><p>A current queue or representative record helps clarify the inputs, the expected output, and where work gets stuck. Use a sanitized example when discussing private records.</p></details><details><summary>Name the decision owner</summary><p>Your manager sets priorities and retains consequential decisions. The assistant prepares the record, follows approved instructions, and routes exceptions with context.</p></details><details><summary>Agree on the review rhythm</summary><p>Choose a manageable first scope, inspect completed work together, and keep corrections attached to the source. Expand the role after the handoff is working reliably.</p></details></div></section>}
@@ -80,8 +83,43 @@ function ServiceDirectory() {
 
 export function ServicesExperience(){return <Wrap className="nx-services"><PageHero title={d.serviceHeading} intro={d.intro} image="services" label={d.brand+' / Services'}/><ServiceDirectory/><ConfirmedDirectory /><Handoff/><Story/><FAQ/><Closing/></Wrap>}
 function List({items}:{items:string[]}){return <ul className="nx-list">{items.map((x,i)=><li key={i}>{x}</li>)}</ul>}
-export function ServiceExperience({ s }: { s: Service }) {
-  const editorial = serviceEditorial[s.slug];
+type ServiceExperienceProps =
+  | { s: Service; offering?: never; slug?: never }
+  | { s?: never; offering: Offering; slug: string };
+
+const specialistAudience: Record<string, string> = {
+  coordination: 'teams coordinating documents, dates, and transaction participants.',
+  closing: 'teams preparing files, appointments, and settlement handoffs.',
+  'post-closing': 'teams keeping final records, delivery, and follow-up traceable.',
+  controls: 'teams organizing evidence, open questions, and reviewer decisions.',
+};
+
+const specialistControls = [
+  'Connect each status to its dated source and approved file reference.',
+  'Record missing evidence alongside the person assigned to review it.',
+  'Confirm any change to the handoff with the authorized owner.',
+];
+
+export function ServiceExperience(props: ServiceExperienceProps) {
+  const { s, offering } = props;
+  const slug = s ? s.slug : props.slug;
+  const editorial = s && serviceEditorial[slug];
+  const [scope, evidence, ...examples] = offering?.editorial?.sections ?? [];
+  const title = s ? editorial?.[0] ?? s.title : offering.editorial?.heading ?? offering.title;
+  const description = s ? s.description : offering.deliverable;
+  const controls = s?.controls ?? specialistControls;
+  const workflow = s ? s.workflow : offering.workflow;
+  const related = offering
+    ? Object.entries(confirmedOfferings)
+      .filter(([candidate, item]) => candidate !== slug && item.group === offering.group)
+      .slice(0, 3)
+      .map(([candidate, item]) => ({ slug: candidate, title: item.title, description: item.deliverable, image: item.photo, alt: item.alt }))
+    : d.services.filter(item => item.slug !== slug).slice(0, 3);
+  const faqs = s?.faqs ?? (offering ? [
+    { question: 'What should be included in the first example?', answer: `${offering.deliverable} Use fictional or redacted records when scoping the work.` },
+    { question: 'Where do exceptions go?', answer: offering.owner },
+    ...(offering.editorial?.questions ?? []),
+  ] : []);
   const sections = [
     ['scope', 'Scope'],
     ['workflow', 'Workflow'],
@@ -90,67 +128,93 @@ export function ServiceExperience({ s }: { s: Service }) {
     ['review-packet', 'Review checklist'],
     ['service-questions', 'FAQ'],
   ] as const;
-  const schema = {
+  const schema = s ? {
     '@context': 'https://schema.org',
     '@type': 'Service',
     name: s.title,
     description: s.description,
     url: `https://${d.domain}/services/${s.slug}`,
     provider: { '@type': 'Organization', name: d.brand },
-  };
+  } : null;
 
   return (
     <Wrap className="nx-detail">
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />
+      {schema && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\\u003c') }} />}
       <ClosingServiceIntro
-        title={editorial?.[0] ?? s.title}
-        description={s.description}
-        directoryLink={<a className="nx-back" href="/services">← All services</a>}
-        image={<Photo src={s.image} alt={s.alt} priority />}
+        title={title}
+        description={description}
+        directoryLink={<a className="nx-back" href={offering ? "/services#additional-services" : "/services"}>{offering ? "All services" : "← All services"}</a>}
+        image={s ? <Photo src={s.image} alt={s.alt} priority /> : (
+          <div className="nx-photo"><Image src={offering.photo} alt={offering.alt} fill priority sizes="(max-width: 800px) 90vw, 46vw" /></div>
+        )}
         actions={<>
-          <Action>Discuss this service</Action>
+          <Action>{offering ? "Discuss this workflow" : "Discuss this service"}</Action>
           <Action href="#scope" quiet>Explore the scope</Action>
         </>}
       />
       <ClosingServiceReading sections={sections}>
         <ClosingServiceSection stage="scope" id="scope">
+          {offering && <span id="offering-scope" className="closing-legacy-anchor" />}
           <p className="nx-label">The work in context</p>
           <h2>A clearer view of the file.</h2>
-          <p className="nx-lead">{s.intro}</p>
-          <p className="nx-audience">Designed for {s.audience.charAt(0).toLowerCase() + s.audience.slice(1)}</p>
+          <p className="nx-lead">{s?.intro ?? scope?.paragraphs[0] ?? description}</p>
+          <p className="nx-audience">Designed for {s ? s.audience.charAt(0).toLowerCase() + s.audience.slice(1) : specialistAudience[offering.group]}</p>
           <div className="closing-scope-detail">
             <h2>A clear role.<br />Useful work in return.</h2>
             <p>Agree on the responsibilities and expected outputs before the role begins. These are the practical pieces your manager can inspect and refine.</p>
             <div className="nx-scope-grid">
-              <article><h3>What we work on</h3><List items={s.work} /></article>
-              <article><h3>What you receive</h3><List items={s.outputs} /></article>
+              <article><h3>{scope?.heading ?? "What we work on"}</h3><List items={s?.work ?? scope?.paragraphs.slice(1) ?? workflow} /></article>
+              <article><h3>{evidence?.heading ?? "What you receive"}</h3><List items={s?.outputs ?? [description, ...(evidence?.paragraphs ?? [])]} /></article>
             </div>
             <details className="nx-inputs" open>
               <summary>What helps us get started</summary>
-              <List items={s.inputs} />
+              <List items={s?.inputs ?? ["A sample file with the transaction and source references", "The current instructions and named reviewing owner"]} />
             </details>
           </div>
         </ClosingServiceSection>
         <ClosingServiceSection stage="workflow" id="workflow">
+          {offering && <span id="offering-workflow" className="closing-legacy-anchor" />}
           <p className="nx-label">A working relationship</p>
           <h2>Easy to follow.<br />Easy to review.</h2>
           <p>Good support is visible in the record. Your team should be able to trace an update, see what remains open, and understand who needs to decide.</p>
           <div className="closing-workflow-columns">
             <div>
               <h3>A practical way to begin</h3>
-              <ol>{s.workflow.map(step => <li key={step}>{step}</li>)}</ol>
+              <ol>{workflow.map(step => <li key={step}>{step}</li>)}</ol>
             </div>
-            <div><h3>How we check the work</h3><List items={s.controls} /></div>
+            <div><h3>How we check the work</h3><List items={controls} /></div>
           </div>
         </ClosingServiceSection>
         <ClosingServiceSection stage="example">
-          <OperatingNotes slug={s.slug} className="closing-example-content" />
+          {offering ? (
+            <section id="working-example" className="closing-example-content">
+              <span id="offering-example" className="closing-legacy-anchor" />
+              <h2>How a real exception reaches the right owner</h2>
+              <p>{offering.example}</p>
+            </section>
+          ) : <OperatingNotes slug={slug} className="closing-example-content" />}
           <div className="closing-scenario-notes">
             <h2>Where this fits in the working day.</h2>
-            {s.scenarios.map(scenario => <p key={scenario}>{scenario}</p>)}
+            {s ? s.scenarios.map(scenario => <p key={scenario}>{scenario}</p>) : (
+              <>
+                {examples.map(({ heading, paragraphs }) => (
+                  <div key={heading}>
+                    <h3>{heading}</h3>
+                    {paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+                  </div>
+                ))}
+                <ScopeExample id={title} />
+              </>
+            )}
           </div>
         </ClosingServiceSection>
         <ClosingServiceSection stage="handoff" id="review-handoff">
+          {offering && <>
+            <span id="offering-handoff" className="closing-legacy-anchor" />
+            <h2>The handoff your team can review</h2>
+            <p>{offering.deliverable}</p>
+            <Action>Discuss your handoff</Action>
+          </>}
           {editorial && (
             <>
               <h2>{editorial[1]}</h2>
@@ -158,28 +222,32 @@ export function ServiceExperience({ s }: { s: Service }) {
               <Action>Discuss your handoff</Action>
             </>
           )}
-          {editorial ? <h3>Decisions stay with you</h3> : <h2>Decisions stay with you</h2>}
-          <List items={s.boundaries} />
+          {offering ? (
+            <><h3>Who owns the decision</h3><List items={[offering.owner]} /></>
+          ) : (
+            <>{editorial ? <h3>Decisions stay with you</h3> : <h2>Decisions stay with you</h2>}<List items={s.boundaries} /></>
+          )}
         </ClosingServiceSection>
-        <ServiceReviewPacket slug={s.slug} />
+        <ServiceReviewPacket slug={slug} />
         <ClosingServiceSection stage="faq" id="service-questions">
+          {offering && <span id="offering-faq" className="closing-legacy-anchor" />}
           <h2>Before we begin.</h2>
-          {s.faqs.map(({ question, answer }) => (
+          {faqs.map(({ question, answer }) => (
             <details key={question}><summary>{question}</summary><p>{answer}</p></details>
           ))}
-          <ServiceReviewQuestion slug={s.slug} />
+          <ServiceReviewQuestion slug={slug} />
         </ClosingServiceSection>
         <section className="nx-related">
           <div className="nx-section-heading">
             <h2>Connect the next piece.</h2>
             <p>Explore related responsibilities that may fit naturally alongside this role.</p>
           </div>
-          <div>{d.services.filter(item => item.slug !== s.slug).slice(0, 3).map(item => <ServiceCard s={item} key={item.slug} />)}</div>
+          <div>{related.map(item => <ServiceCard s={item} key={item.slug} />)}</div>
         </section>
         <ClosingServiceSection stage="contact">
-          <h2>{d.close}</h2>
-          <p>Tell us what needs attention. We’ll help you turn the work into a clear support role.</p>
-          <Action />
+          <h2>{offering ? "Plan the first handoff" : d.close}</h2>
+          <p>{offering ? "Bring a representative task, its approved source and the name of the reviewer." : "Tell us what needs attention. We’ll help you turn the work into a clear support role."}</p>
+          {offering ? <Action>Schedule a consultation</Action> : <Action />}
         </ClosingServiceSection>
       </ClosingServiceReading>
     </Wrap>

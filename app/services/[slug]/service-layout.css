@@ -439,9 +439,11 @@ main :is(.nx-detail-hero, .confirmed-hero):has(> [data-service-masthead]).confir
   }
 }
 
-/* The original and specialist services share the Stakeholder Updates layout. */
-.confirmed-offering.closing-specialist-service {
-  width: 100%;
+/* Earlier specialist section links still resolve after the template update. */
+.closing-legacy-anchor {
+  display: block;
+  height: 0;
+  scroll-margin-top: 3.5rem;
 }
 
 main .closing-service-intro .nx-photo {

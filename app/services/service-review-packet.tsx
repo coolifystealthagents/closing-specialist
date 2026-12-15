@@ -9,7 +9,12 @@ type ClosingReview = {
   answer: string;
   scenario: string;
   deliverable: string;
+  nextReview: string;
   followUp: {
+    question: string;
+    answer: string;
+  };
+  nextQuestion: {
     question: string;
     answer: string;
   };
@@ -41,6 +46,7 @@ export function ServiceReviewPacket({ slug, className }: { slug: string; classNa
             <h3>How to review the handoff</h3>
             <p>{review.review}</p>
             <p data-closing-deliverable="">{review.deliverable}</p>
+            <p data-closing-next-review="">{review.nextReview}</p>
           </div>
         </div>
       </div>
@@ -61,6 +67,10 @@ export function ServiceReviewQuestion({ slug }: { slug: string }) {
       <details data-service-follow-up="">
         <summary>{review.followUp.question}</summary>
         <p>{review.followUp.answer}</p>
+      </details>
+      <details data-closing-next-question="">
+        <summary>{review.nextQuestion.question}</summary>
+        <p>{review.nextQuestion.answer}</p>
       </details>
     </>
   );
