@@ -528,7 +528,16 @@
       "position": "50% 50%"
     }
   ],
-  "blog": [],
+  "blog": [
+    {
+      "slug": "closing-coordinator",
+      "title": "Closing Coordinator",
+      "description": "An overview of the role of a Closing Coordinator in real estate transactions, detailing their responsibilities, skills, and how they support the closing process.",
+      "category": "Role design",
+      "date": "2026-12-19",
+      "image": "/thumbnails/december-19/closing-coordinator.png"
+    }
+  ],
   "research": [],
   "photos": {
     "home": {
