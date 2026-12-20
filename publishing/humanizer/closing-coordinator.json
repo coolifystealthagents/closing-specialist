@@ -1,0 +1,21 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/closing-coordinator.before.md",
+  "before_sha256": "1cd40bcdbee00a38b6d8d1f98ffcf03026b3f3f7e4a5fe6110a69d2089e3cce6",
+  "audit_path": "publishing/humanizer/closing-coordinator.audit.md",
+  "final_sha256": "0d78ffd3f4d7c622bee123a15b4e06a99a437d5a811f6b5b192f625969d8445c",
+  "passes": ["humanize", "audit", "final_fix"],
+  "reviewed_sections": [
+    "Closing Coordinator",
+    "Role and Responsibilities of a Closing Coordinator",
+    "Key Skills and Qualifications",
+    "Daily Tasks and Workflow",
+    "Interaction with Real Estate Agents and Title Companies",
+    "Challenges and Best Practices in Closing Coordination",
+    "FAQ"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
