@@ -1,0 +1,25 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/post-closing-coordinator.before.md",
+  "before_sha256": "72077664efd7169f60f47816a89ef179fb89044767efab3b51649c35b8b41b46",
+  "audit_path": "publishing/humanizer/post-closing-coordinator.audit.md",
+  "final_sha256": "11f7c8ec69073162ff36e660eee9e2d09c9fce7944b2b2e258c677c5f6edd4f5",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Post Closing Coordinator",
+    "Definition and Role of a Post Closing Coordinator",
+    "Key Responsibilities After Closing",
+    "Importance of Post Closing Coordination",
+    "Tools and Best Practices for Effective Post Closing",
+    "Career Opportunities and Skills Required",
+    "FAQ"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
