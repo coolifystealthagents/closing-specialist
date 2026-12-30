@@ -1,0 +1,26 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/real-estate-transaction-coordinator.before.md",
+  "before_sha256": "018967112173e6da553fbc50036d8abed42c47a1e6dc56b8677bc3e637cc7174",
+  "audit_path": "publishing/humanizer/real-estate-transaction-coordinator.audit.md",
+  "final_sha256": "c00204b5238684518f9a88d08ceafa6b8744170b5bcdf4da269dee69c7af3f99",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Transaction Coordinator Jobs in North Carolina",
+    "Introduction to Transaction Coordinators",
+    "Key Responsibilities in North Carolina",
+    "Required Skills and Qualifications",
+    "Typical Work Environment and Employers",
+    "How to Apply for Transaction Coordinator Jobs",
+    "Career Growth and Opportunities",
+    "FAQ"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
