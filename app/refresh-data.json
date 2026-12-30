@@ -530,6 +530,14 @@
   ],
   "blog": [
     {
+      "slug": "post-closing-coordinator",
+      "title": "Post Closing Coordinator",
+      "description": "A detailed look at the role of Post Closing Coordinators, focusing on their responsibilities and importance in completing real estate transactions.",
+      "category": "Role design",
+      "date": "2026-12-29",
+      "image": "/thumbnails/december-29/post-closing-coordinator.png"
+    },
+    {
       "slug": "closing-coordinator",
       "title": "Closing Coordinator",
       "description": "An overview of the role of a Closing Coordinator in real estate transactions, detailing their responsibilities, skills, and how they support the closing process.",
