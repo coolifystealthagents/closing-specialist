@@ -75,3 +75,14 @@ body:has(.mobile-toc) .oct22-sticky-toc{display:none!important}
   .prose .article-banner-cta{width:100%;justify-content:center}
   .article-hero-media{box-shadow:4px 4px 0 #0a231c66}
 }
+
+/* Structured table and step subsections for timeline guides. */
+.article-shell .prose .article-subsection{margin:0 0 1.6rem}
+.article-shell .prose h3{font-family:var(--display);font-size:clamp(1.25rem,2vw,1.6rem);line-height:1.2;margin:1.6rem 0 .6rem;color:var(--ink)}
+.article-shell .prose .table-scroll{max-width:100%;overflow-x:auto;margin:0 0 1.6rem;border:1px solid var(--rule);border-radius:3px;background:#fff}
+.article-shell .prose .timeline-table{border-collapse:collapse;width:100%;min-width:560px;font-family:var(--body);font-size:.92rem;line-height:1.45;color:#2b3d37;margin:0}
+.article-shell .prose .timeline-table caption{caption-side:top;text-align:left;font-family:var(--display);font-size:1.2rem;line-height:1.25;padding:.85rem 1rem;color:var(--ink);border-bottom:1px solid var(--rule)}
+.article-shell .prose .timeline-table th{background:var(--evergreen);color:#fff;text-align:left;padding:.65rem .85rem;font-family:var(--body);font-size:.85rem;font-weight:700;letter-spacing:.02em}
+.article-shell .prose .timeline-table tbody th{background:transparent;color:var(--ink);font-weight:700;border-top:1px solid var(--rule);letter-spacing:0;font-size:.92rem}
+.article-shell .prose .timeline-table td{padding:.6rem .85rem;border-top:1px solid var(--rule);vertical-align:top;font-family:var(--body);font-size:.92rem;line-height:1.45;margin:0}
+.article-shell .prose .timeline-table tbody tr:nth-child(even) td,.article-shell .prose .timeline-table tbody tr:nth-child(even) th{background:var(--paper-light)}

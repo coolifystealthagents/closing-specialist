@@ -80,6 +80,17 @@ export default async function BlogArticle({ params }: { params: Promise<{ slug: 
           const section = <section key={headingId} aria-labelledby={headingId}>
             <h2 id={headingId}>{s.heading}</h2>
             {s.paragraphs.map((x, j) => <p key={`${i}-${j}`}>{renderInline(x, `${i}-${j}`)}</p>)}
+            {s.subsections?.map((sub, k) => <div key={`${i}-sub-${k}`} className="article-subsection">
+              <h3>{sub.heading}</h3>
+              {sub.paragraphs.map((x, j) => <p key={`${i}-${k}-${j}`}>{renderInline(x, `${i}-${k}-${j}`)}</p>)}
+            </div>)}
+            {s.table && <div className="table-scroll" role="region" aria-label={s.table.title} tabIndex={0}>
+              <table className="timeline-table">
+                <caption>{s.table.title}</caption>
+                <thead><tr>{s.table.columns.map((c, k) => <th key={k} scope="col">{c}</th>)}</tr></thead>
+                <tbody>{s.table.rows.map((row, r) => <tr key={r}>{row.map((cell, k) => k === 0 ? <th key={k} scope="row">{cell}</th> : <td key={k}>{cell}</td>)}</tr>)}</tbody>
+              </table>
+            </div>}
           </section>;
           if (i === middleIndex) return [<BodyBanner key={`banner-middle-${i}`} pos="middle" />, section];
           return section;

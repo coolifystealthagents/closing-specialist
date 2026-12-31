@@ -530,6 +530,14 @@
   ],
   "blog": [
     {
+      "slug": "escrow-process-timeline",
+      "title": "Understanding the Escrow Process Timeline",
+      "description": "A comprehensive guide to the escrow process timeline, detailing each step involved in buying a home and how to manage the process effectively.",
+      "category": "Closing controls",
+      "date": "2026-12-31",
+      "image": "/thumbnails/december-31/escrow-process-timeline.png"
+    },
+    {
       "slug": "real-estate-transaction-coordinator",
       "title": "Transaction Coordinator Jobs in North Carolina",
       "description": "Explore the role of transaction coordinators in North Carolina, including job responsibilities, qualifications, and how to pursue a career in this field.",
