@@ -1,0 +1,36 @@
+{
+  "policy": "plain-language-humanizer-2026-12-08",
+  "skill_commit": "a32f24407364c74c812b43c15926d638bee1e072",
+  "before_path": "publishing/humanizer/escrow-process-timeline.before.md",
+  "before_sha256": "4724b80456d71db2731cb6458c984d9042ffbe0711a19f941b087820784f4e6b",
+  "audit_path": "publishing/humanizer/escrow-process-timeline.audit.md",
+  "final_sha256": "26bea14bc0e237397ee97c1812e489f2c5cf75d5877c84ddb115b2191cb56896",
+  "passes": [
+    "humanize",
+    "audit",
+    "final_fix"
+  ],
+  "reviewed_sections": [
+    "Understanding the Escrow Process Timeline",
+    "What is Escrow in Real Estate?",
+    "Step-by-Step Escrow Timeline",
+    "Step 1: Offer accepted",
+    "Step 2: Earnest money",
+    "Step 3: Home check",
+    "Step 4: Value check",
+    "Step 5: Loan review",
+    "Step 6: Closing Disclosure",
+    "Step 7: Final walk-through",
+    "Step 8: Closing day",
+    "Step 9: Funds and deed",
+    "Typical Escrow Timeline Steps",
+    "Key Parties Involved in Escrow",
+    "Common Escrow Milestones and Deadlines",
+    "How to Navigate Escrow Successfully",
+    "Potential Delays and How to Avoid Them",
+    "FAQ"
+  ],
+  "unreviewed_sections": [],
+  "plain_language_review": true,
+  "facts_preserved": true
+}
